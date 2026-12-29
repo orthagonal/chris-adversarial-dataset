@@ -1,0 +1,3 @@
+{"id":"seed_4d2d7f73ac9b199d8449342b","source_id":"127368","function":"tgt1","expression":["andi","arg0",["subi",0,"arg0"]],"url":"https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127368"}
+{"id":"seed_0bbf867273d22a232718a269","source_id":"127368","function":"tgt2","expression":["muli",["andi","arg1",["subi",0,"arg1"]],"arg0"],"url":"https://gcc.gnu.org/bugzilla/show_bug.cgi?id=127368"}
+{"id":"seed_a9cdcf859f7d361281523a4a","source_id":"63568","function":"test","expression":["ori",["andi","arg0",["xori","arg2",4294967295]],["andi","arg1","arg2"]],"url":"https://gcc.gnu.org/bugzilla/show_bug.cgi?id=63568"}

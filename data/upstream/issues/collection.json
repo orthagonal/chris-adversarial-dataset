@@ -1,0 +1,10 @@
+{
+  "llvm_query": "repo:llvm/llvm-project label:missed-optimization is:issue",
+  "gcc_query": "keywords=missed-optimization; short_desc=missed optim; newest IDs first",
+  "pages_requested": 10,
+  "counts": {
+    "llvm": 1000,
+    "gcc": 679
+  },
+  "errors": []
+}

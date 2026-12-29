@@ -1,0 +1,9 @@
+{
+  "note": "Only straight-line total i32 integer expressions; unsupported cases remain in licensed source snapshots.",
+  "pairs": 278,
+  "seeds": 59,
+  "stats": {
+    "minotaur_parsed_files": 240,
+    "souper_parsed_files": 462
+  }
+}

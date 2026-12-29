@@ -1,0 +1,8 @@
+{
+  "errors": [],
+  "leads": 489,
+  "note": "No issue prose is redistributed. Pairs are normalized i32 expressions; reported performance is not independently established.",
+  "pairs": 2,
+  "proved": 2,
+  "query": "repo:llvm/llvm-project label:missed-optimization \"@src\" \"@tgt\" in:body"
+}

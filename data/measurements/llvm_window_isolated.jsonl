@@ -1,0 +1,6 @@
+{"beats_both_originals": ["llvm"], "id": "7199d16c262a2e9775bb5070", "native_checks": 2000, "sizes": {"gcc": {"original": 24, "rewritten": 24}, "llvm": {"original": 24, "rewritten": 20}}}
+{"beats_both_originals": ["llvm"], "id": "46c983d7f3a863ec0b3a650e", "native_checks": 2000, "sizes": {"gcc": {"original": 29, "rewritten": 29}, "llvm": {"original": 31, "rewritten": 19}}}
+{"beats_both_originals": ["llvm"], "id": "b613246f1c69820960b77c51", "native_checks": 2000, "sizes": {"gcc": {"original": 8, "rewritten": 8}, "llvm": {"original": 10, "rewritten": 7}}}
+{"beats_both_originals": ["llvm"], "id": "10a9fde6ee3d7e283171b72f", "native_checks": 2000, "sizes": {"gcc": {"original": 8, "rewritten": 8}, "llvm": {"original": 9, "rewritten": 7}}}
+{"beats_both_originals": ["llvm"], "id": "dce486da06ddce81d7aae591", "native_checks": 2000, "sizes": {"gcc": {"original": 29, "rewritten": 29}, "llvm": {"original": 31, "rewritten": 18}}}
+{"beats_both_originals": ["llvm"], "id": "a4667bc859ad5f8133b447e4", "native_checks": 2000, "sizes": {"gcc": {"original": 27, "rewritten": 27}, "llvm": {"original": 27, "rewritten": 23}}}

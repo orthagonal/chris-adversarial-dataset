@@ -1,0 +1,13 @@
+{
+  "phases": {
+    "frontend": {"status": "issue_leads_only", "required_context": ["types", "language_rules", "preprocessor_state"]},
+    "ssa": {"status": "verified_scalar_subset", "required_context": ["typed_use_def_graph", "bit_width", "integer_semantics"]},
+    "instruction_selection": {"status": "issue_leads_only", "required_context": ["target_features", "legal_instructions", "operand_constraints"]},
+    "register_allocation": {"status": "issue_leads_only", "required_context": ["liveness", "register_classes", "interference", "spill_cost"]},
+    "machine_optimization": {"status": "issue_leads_only", "required_context": ["machine_instructions", "target_constraints", "liveness"]},
+    "code_emission": {"status": "issue_leads_only", "required_context": ["encoding", "relocations", "target"]},
+    "link_time": {"status": "issue_leads_only", "required_context": ["symbols", "visibility", "module_graph"]}
+  },
+  "scope_tags": ["local", "loop", "interprocedural", "cross_phase"],
+  "note": "Phase hints on issue leads are heuristic. Cross-phase records require explicit input and output phase contracts; none are verified in the current corpus."
+}

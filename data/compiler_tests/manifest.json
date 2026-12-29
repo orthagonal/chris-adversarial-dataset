@@ -1,0 +1,3024 @@
+{
+  "gcc": {
+    "available": 3040,
+    "commit": "47ed7821b813d0b1e0bf876bcc62d607c5519bf2",
+    "directory": "gcc/testsuite/gcc.dg/tree-ssa",
+    "errors": [],
+    "extension": ".c",
+    "files": [
+      {
+        "path": "addadd-2.c",
+        "sha256": "d8c15999260de58885a660f872ed1cf4c9fd66822cfaba6588afbbde4bd833c3",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/addadd-2.c"
+      },
+      {
+        "path": "addadd.c",
+        "sha256": "01d004a1b2201ff214d50860d238102dad6c697636e650fd9ed01a4991e00a20",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/addadd.c"
+      },
+      {
+        "path": "and-1.c",
+        "sha256": "c8e5ea1e601d6b80a3e8d3a0ddb6a1eafe4f0922b9ef596d4dc82a491745de47",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/and-1.c"
+      },
+      {
+        "path": "and-shift-1.c",
+        "sha256": "e9b23d5025cff7be0b9a8e7e8f0bcb115a69a4ac09e2d389ab23ec92f5b576ae",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/and-shift-1.c"
+      },
+      {
+        "path": "andnegcmp-1.c",
+        "sha256": "7fb68ce51aedbbf9216e1f282b654adc30e71a7cd96117a9519ff0db5ce3c087",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/andnegcmp-1.c"
+      },
+      {
+        "path": "andnegcmp-2.c",
+        "sha256": "485013334e9006575535024f354596ed32bfb079be79db69bb357aad187de70f",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/andnegcmp-2.c"
+      },
+      {
+        "path": "andnot-1.c",
+        "sha256": "8c77817bff5c8298fcc9c0aa3260d96ed45072900cfc90e24b1062f4f4f5ba02",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/andnot-1.c"
+      },
+      {
+        "path": "andnot-2.c",
+        "sha256": "9a83e37d0c4927253bcdd39d6a70b600f924b67c412dda91fd090f049ceb52db",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/andnot-2.c"
+      },
+      {
+        "path": "andor-1.c",
+        "sha256": "889f7e69c307e780d1932e78366e58f1653db83354be4603b2f092f135f381ad",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/andor-1.c"
+      },
+      {
+        "path": "andor-3.c",
+        "sha256": "fcc3bde1b796dc961b7c7bee50df11d59f9af9a9d4725e512323abefbdaccec5",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/andor-3.c"
+      },
+      {
+        "path": "andor-4.c",
+        "sha256": "e74f6f342c1f66ea530eb1a23e99c0b7796788603a87e84b86342bd3f3bda37e",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/andor-4.c"
+      },
+      {
+        "path": "andor-5.c",
+        "sha256": "b1ba0991816002a4a33e94d80b0993661a0a2c8434670807f1e768fcf634dcc1",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/andor-5.c"
+      },
+      {
+        "path": "andor-6.c",
+        "sha256": "5b9aeb75cf517f7983456b10c6077cbf5094c18fd35bbaadb8f648d13bd66ab9",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/andor-6.c"
+      },
+      {
+        "path": "andor-7.c",
+        "sha256": "0aa34dbe15fa5596f4f2a9c557db3e8f749bcdce94bb66ff4401d403cb14a34c",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/andor-7.c"
+      },
+      {
+        "path": "andor-8.c",
+        "sha256": "7a3e9cc653dc900d628612cbccafeecb33a856d0064f7c1a85eb75193080ed83",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/andor-8.c"
+      },
+      {
+        "path": "andor-bool-1.c",
+        "sha256": "ef6d180150969628b275280e872fdbcd0ec37c6e36f813d82e55456619ee5409",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/andor-bool-1.c"
+      },
+      {
+        "path": "bit-assoc.c",
+        "sha256": "0e0d96363554d6b113ede14ad8b9b25e3fc94dac2c017d1c794f77dd27a9dcf2",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bit-assoc.c"
+      },
+      {
+        "path": "bit1neg-1.c",
+        "sha256": "f5d88b2d638814cfaa95952779a8e50146e47328f9ba86973838d9c0446e6440",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bit1neg-1.c"
+      },
+      {
+        "path": "bit_op_cvt.1.c",
+        "sha256": "e496a2b2c80ecacf644a6194759803abee4357e9c9080fe152546c94e7ebdd36",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bit_op_cvt.1.c"
+      },
+      {
+        "path": "bit_op_cvt.2.c",
+        "sha256": "18ec435bbcc62d5894a036bc8da4de3b1b4a2dfadde5b4aac8ebcfc443164415",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bit_op_cvt.2.c"
+      },
+      {
+        "path": "bit_op_cvt.3.c",
+        "sha256": "6c13d9968e569ae99c0d9897ee2479dc9836819fd20f70d95a98f56fc23bf999",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bit_op_cvt.3.c"
+      },
+      {
+        "path": "bit_op_cvt.4.c",
+        "sha256": "569004c6d7f794ae7ce354d8c37299911c00bd6699f1542bbb7e645320e804ac",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bit_op_cvt.4.c"
+      },
+      {
+        "path": "bit_op_cvt.5.c",
+        "sha256": "95700561b138807a866a52ed32cace64874ae6e5d6605185dc1fe1999bac7663",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bit_op_cvt.5.c"
+      },
+      {
+        "path": "bit_op_cvt.6.c",
+        "sha256": "c52023fbccc7cd0ee56da1747c7a93359872a8b748350480bed376aec014b9c9",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bit_op_cvt.6.c"
+      },
+      {
+        "path": "bitcmp-1.c",
+        "sha256": "4d4361d029e67550d71a6af9c062f96259f70d083b370a5870442a9fa90c4e4c",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bitcmp-1.c"
+      },
+      {
+        "path": "bitcmp-2.c",
+        "sha256": "9ef06e1fa57e4f9cf423b669507ec2dcfb7e9220f8649091c944501326b5a5c8",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bitcmp-2.c"
+      },
+      {
+        "path": "bitcmp-3.c",
+        "sha256": "c0a35816f1e1ac2fe767a31f248aacda9be96e2c37c4eae0a860ed2f92d7c557",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bitcmp-3.c"
+      },
+      {
+        "path": "bitcmp-4.c",
+        "sha256": "0716191892c9ef93f7cb925f787789ff120d57f7f1c2c13afc0448ca44583577",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bitcmp-4.c"
+      },
+      {
+        "path": "bitcmp-6.c",
+        "sha256": "d8af0fe7b7a21d8bd22bb3b5d935e3e9dc27e16f9796266a3c241f8493c8abf4",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bitcmp-6.c"
+      },
+      {
+        "path": "bitcmp-7.c",
+        "sha256": "19cdf0d3647fe4293de515c0694faa207c0bcff7f05957f0a91cfb6821a6a7d0",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bitcmp-7.c"
+      },
+      {
+        "path": "bitint-loop-opt-1.c",
+        "sha256": "2a483247e9f826b0f0dc89ffa58efcdf40f6e5c12d749ba149b71b84ad5437fe",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bitint-loop-opt-1.c"
+      },
+      {
+        "path": "bitops-1.c",
+        "sha256": "48470203dde75c9012fa48e92ce9b9c947a44e8a80dae3d5d84737651e3ae494",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bitops-1.c"
+      },
+      {
+        "path": "bitops-10.c",
+        "sha256": "383b1687eabb7e839b8825f9427ae3a71ff8e508757c55153d38b941e9043894",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bitops-10.c"
+      },
+      {
+        "path": "bitops-11.c",
+        "sha256": "f12f4cb459e4ed889411fd3acb8e49d9f36c501bb79658157941f98c90335122",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bitops-11.c"
+      },
+      {
+        "path": "bitops-12.c",
+        "sha256": "1aad4b0e5ba353996df7320b1f9f11f2b9c8165a83aedc46ae919d9ec71a8cee",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bitops-12.c"
+      },
+      {
+        "path": "bitops-13.c",
+        "sha256": "6cab1b7a175c4a21e284e31e93acca09b6f72ee46c80a1daf70d6e881c7822d9",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bitops-13.c"
+      },
+      {
+        "path": "bitops-14.c",
+        "sha256": "24b3752b6a34cb2558fdcda021fcc40f01cada569711cef739d0737c432a5774",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bitops-14.c"
+      },
+      {
+        "path": "bitops-15.c",
+        "sha256": "f2635a4221fe6ca341fae42c57ad8ad38f2d8770f8d66ac6b46e0df60e5312e8",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bitops-15.c"
+      },
+      {
+        "path": "bitops-2.c",
+        "sha256": "7f219736592027a5af5ce693d50ccc58a1256fc61581c1913661501c551cf678",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bitops-2.c"
+      },
+      {
+        "path": "bitops-3.c",
+        "sha256": "7f96c0af183700e7bd15474a0e4697162813e259fee82d5bf81dd3623c69a5c4",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bitops-3.c"
+      },
+      {
+        "path": "bitops-4.c",
+        "sha256": "d7f5a6329691f7b9ff9977631a9f37148ba4bda8a467e40c01cb7fb307563b7e",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bitops-4.c"
+      },
+      {
+        "path": "bitops-5.c",
+        "sha256": "c3b0668267be29cc714609fa82a4972a903fafcbaf4fcf5d11ae8ff32939aad8",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bitops-5.c"
+      },
+      {
+        "path": "bitops-6.c",
+        "sha256": "60f731ea8c309e2889851b46f81585d359234a1f6cc60887c1d0fac9703938e8",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bitops-6.c"
+      },
+      {
+        "path": "bitops-8.c",
+        "sha256": "452c804724b9056f69da3f534f217f75e197d6e3537ae06a41d1ed856e0a7a9c",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bitops-8.c"
+      },
+      {
+        "path": "bitops-9.c",
+        "sha256": "c773505bd7cd5ab39f0a0feab03e4ab4b004a0da8581fb25a49adc895ed51ca8",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bitops-9.c"
+      },
+      {
+        "path": "bitops-bool-1.c",
+        "sha256": "26cbf6a6efc885f2813a38d69a5ed73eb760c2b27717ab8649143bba7eba5c45",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bitops-bool-1.c"
+      },
+      {
+        "path": "bitwise-sink.c",
+        "sha256": "42d53f706146d7b3f6886814883d148ea03823d693b955014f5bdb60a4d9cbee",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bitwise-sink.c"
+      },
+      {
+        "path": "bool-eq-bitxor.c",
+        "sha256": "d55d44246c5336de72339dfb69dc7330b89aca7360775c69da0a8474b219d997",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bool-eq-bitxor.c"
+      },
+      {
+        "path": "bool-xor-zero-one-valued.c",
+        "sha256": "597604af770a92b75a02a84e2917718e3211faea4e2cfa2643cee2c695e2ce76",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/bool-xor-zero-one-valued.c"
+      },
+      {
+        "path": "branchless-cond-add-2.c",
+        "sha256": "545c0e90f304af4b248e71465f23565d53378e3e609aa46c75e638dc93559b4e",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/branchless-cond-add-2.c"
+      },
+      {
+        "path": "branchless-cond-add.c",
+        "sha256": "08ec4ef8c037812065c22c7af2a302431df3fe18ceb10f8b2e4c900e5476f151",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/branchless-cond-add.c"
+      },
+      {
+        "path": "builtins-folding-generic.c",
+        "sha256": "e3cb7386683713123e4a119e9ff1e5d05f9cbb129741fa38e023e869bdceaee5",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/builtins-folding-generic.c"
+      },
+      {
+        "path": "builtins-folding-gimple-2.c",
+        "sha256": "1e5b0215e39b0b0bd141f5ff1c3a1dc65da81a67ee1ec8c8538cfd226fbc6761",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/builtins-folding-gimple-2.c"
+      },
+      {
+        "path": "builtins-folding-gimple-3.c",
+        "sha256": "b287f90ae7f9a5b32d6e9878ba1152b1c21658e6a845cf122be8a2918f73cde5",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/builtins-folding-gimple-3.c"
+      },
+      {
+        "path": "builtins-folding-gimple-4.c",
+        "sha256": "7bf448cf51c1ba8dda789a290c4c76fccb800cb137740b2e42b64e9f0dc4a5d1",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/builtins-folding-gimple-4.c"
+      },
+      {
+        "path": "builtins-folding-gimple-ub.c",
+        "sha256": "48bdb04546c1c1b823b3e5b8e68e2b5b206a3c85573b0ee59787fe7b39058cac",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/builtins-folding-gimple-ub.c"
+      },
+      {
+        "path": "builtins-folding-gimple.c",
+        "sha256": "e2e0283b590c03b837a7ff1f4c7dc856d805302141cbdf871db27e4483ee9cf2",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/builtins-folding-gimple.c"
+      },
+      {
+        "path": "cmpbit-1.c",
+        "sha256": "b792ad03ec569ec922f216115803d0bb2306904cd4321fb75ee2285af2620e13",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/cmpbit-1.c"
+      },
+      {
+        "path": "cmpbit-2.c",
+        "sha256": "4afdcb644ea28b79a7e7d34c5d547cae6fe4f4406b8b298ec39dba5c25679c2d",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/cmpbit-2.c"
+      },
+      {
+        "path": "cmpbit-3.c",
+        "sha256": "d3577b5b42ee8265ce8e8bf77c9e0d24bd62b9c6311e737006bc509eb3a27de3",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/cmpbit-3.c"
+      },
+      {
+        "path": "cmpbit-4.c",
+        "sha256": "f6d275605dbcf5aa3119a121f9ad0b3948b1ab094a50a8ffb22ad62900ffe263",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/cmpbit-4.c"
+      },
+      {
+        "path": "cmpbit-5.c",
+        "sha256": "3f9b48a730fd38ad4060fad9b37fac9bc702c933171b8d7be8e5e00cde2089da",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/cmpbit-5.c"
+      },
+      {
+        "path": "cmpbit-6.c",
+        "sha256": "c9b34ad094a83c638a3bde65a3c6493037e760b25d4c54f58741e1309ceab790",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/cmpbit-6.c"
+      },
+      {
+        "path": "cmpbit-7.c",
+        "sha256": "5f16719dbc27573ff0192f82bc3985c700fe8eb870004bb833409735aa46efab",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/cmpbit-7.c"
+      },
+      {
+        "path": "cmpmul-1.c",
+        "sha256": "622eb95f2539d14add4406a2c1203ba3ee72ff57df398ed64bcb142445b31237",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/cmpmul-1.c"
+      },
+      {
+        "path": "cmpxor-1.c",
+        "sha256": "260fc5aa7735ff3071323725602c0cd24b461eb92c22e022d866251c1fa5e032",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/cmpxor-1.c"
+      },
+      {
+        "path": "cmpxor-2.c",
+        "sha256": "e75c253fe30c6da02f6243c64573a4cdc9c745d4cc9afec3e419dcdb11cb5777",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/cmpxor-2.c"
+      },
+      {
+        "path": "cond-add-1.c",
+        "sha256": "0dcc97cad949bf5d6c48bc397ad2abb87396e94ecda00182de05a64229449f34",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/cond-add-1.c"
+      },
+      {
+        "path": "cond-add-2.c",
+        "sha256": "f173e3d8cfcf3a409df79619a2b7500718511c3e1366e16bdefa01b71d36e644",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/cond-add-2.c"
+      },
+      {
+        "path": "copysign-signbit.c",
+        "sha256": "a389be70acba2fa0072002640c268b59a558773b1e9f4c24e6c67258aea95a56",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/copysign-signbit.c"
+      },
+      {
+        "path": "divmul-mod-1.c",
+        "sha256": "04ce1b7a80a8f6cff7eb6907ffbf774a1bcd39d9f785b6d4a48ad39bd1cfe70b",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/divmul-mod-1.c"
+      },
+      {
+        "path": "evrp-ignore.c",
+        "sha256": "d8c5f1c125df2b26668e1b6fbeb64d661e5f18df99a1fc0af2ceae70e11f80ae",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/evrp-ignore.c"
+      },
+      {
+        "path": "factor_op_phi-1.c",
+        "sha256": "f613f63cd0ce31a6b7703fa5fceed4a7b2fad323636ead91f31990be33e9954f",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/factor_op_phi-1.c"
+      },
+      {
+        "path": "factor_op_phi-2.c",
+        "sha256": "6b9012c08b93fbaa8baae7d8402c6b352eab5d7af531a3331e97b999d184f322",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/factor_op_phi-2.c"
+      },
+      {
+        "path": "factor_op_phi-3.c",
+        "sha256": "bfb45c8db5b63ceb67143617666e91502b462c11efbea5e1f7b7f58903e9b2d5",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/factor_op_phi-3.c"
+      },
+      {
+        "path": "factor_op_phi-4.c",
+        "sha256": "467e3d03321e1f768fd87bf06f04d79a89750373f1ac48b3cfde3e8b5984280e",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/factor_op_phi-4.c"
+      },
+      {
+        "path": "factor_op_phi-load-offsets-1.c",
+        "sha256": "7282e78eacf3dc01124d44abf68986f827eb9dc7e15b6e44f41cc44aeb658359",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/factor_op_phi-load-offsets-1.c"
+      },
+      {
+        "path": "factor_op_phi-load-offsets-2.c",
+        "sha256": "61b69bf462f8519cf61897d0007d6dff22eac90f7bd21168ef63113a9622170c",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/factor_op_phi-load-offsets-2.c"
+      },
+      {
+        "path": "factor_op_phi-load-offsets-3.c",
+        "sha256": "6b50fc737bca3a750acf9d006a7ff5b5d43ffae4f8fcc3690822390da87289bf",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/factor_op_phi-load-offsets-3.c"
+      },
+      {
+        "path": "factor_op_phi-load-stores-1.c",
+        "sha256": "938cfc9d427950075bca6ef672c1239add14cbbe3da76c23b46f09e42fddde45",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/factor_op_phi-load-stores-1.c"
+      },
+      {
+        "path": "factor_op_phi-load-target_mem-1.c",
+        "sha256": "970140152172859d4bdd5e84bce6a775ecb58f4b6607dc073ff57138e5b4e5b2",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/factor_op_phi-load-target_mem-1.c"
+      },
+      {
+        "path": "factor_op_phi-load-vect-1.c",
+        "sha256": "433cfcb58d7a1d13a7edd78cd346674cdb2c8df601386d49949c2357b12be077",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/factor_op_phi-load-vect-1.c"
+      },
+      {
+        "path": "factor_op_phi-restrict-1.c",
+        "sha256": "8cc8c1997c376b85be476437c17c12b145dfdff490f4fb5d997da3ff85642f1b",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/factor_op_phi-restrict-1.c"
+      },
+      {
+        "path": "fold-xor-and-or-1.c",
+        "sha256": "ddfbf178b44c28623811fbd5894f51791cc0a82ef04939834eca77fe56901c3b",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/fold-xor-and-or-1.c"
+      },
+      {
+        "path": "fold-xor-and-or.c",
+        "sha256": "c7572a34a7ed8e108dfb65743402c513fd2fbbd52108a4176554644378439275",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/fold-xor-and-or.c"
+      },
+      {
+        "path": "fold-xor-or-1.c",
+        "sha256": "59331037b5c19326fddb58e8f867bd754b6882e8cc23cdfec218b21bdad2778b",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/fold-xor-or-1.c"
+      },
+      {
+        "path": "fold-xor-or.c",
+        "sha256": "c2f082543942b25e68074f7acee54855e75ddb7b373400b75d261c8e1fdd8c86",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/fold-xor-or.c"
+      },
+      {
+        "path": "foldaddr-1.c",
+        "sha256": "ef4598f112a66a1823d244d429c8ead8a3b6edb6626410c8045ace13aecf6f42",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/foldaddr-1.c"
+      },
+      {
+        "path": "foldcast-1.c",
+        "sha256": "dc06e5dd3bfc31adfd2ae535fb34800a791c1c643674a495e6d43a06e8a09997",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/foldcast-1.c"
+      },
+      {
+        "path": "foldconst-1.c",
+        "sha256": "fad8dacfc8d4b80d7ac58096eeb2d9b870dcf4aec1dca8cb83c213369c012b80",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/foldconst-1.c"
+      },
+      {
+        "path": "foldconst-2.c",
+        "sha256": "8a14997276d0e47401e97800ddeb19d233d4ab7a7a399c18945672a1af2fa109",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/foldconst-2.c"
+      },
+      {
+        "path": "foldconst-3.c",
+        "sha256": "fd3306d31f3ff4ce0dcd531e8f6a12a035ae9a66a46a7d8758df5993df18b92b",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/foldconst-3.c"
+      },
+      {
+        "path": "foldconst-4.c",
+        "sha256": "a23813da28625217652672648e90425ab96d7dd7c17d2cff70ece422d74310a4",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/foldconst-4.c"
+      },
+      {
+        "path": "foldconst-5.c",
+        "sha256": "df1875aa9bc99a5c567c05ec24a1e1fc39339bcaf6fac2ae8871a91ae9b2dabf",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/foldconst-5.c"
+      },
+      {
+        "path": "foldconst-6.c",
+        "sha256": "528c3db7d58f5d8d8fcdadf8ceb1d089bd750c1fd13b8449a91c567fdd8dd907",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/foldconst-6.c"
+      },
+      {
+        "path": "foldstring-1.c",
+        "sha256": "4cbea286ce51492ea54de6c70aa1716bcd76c839ec15529c7f4eec4b223f4d4b",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/foldstring-1.c"
+      },
+      {
+        "path": "forwprop-1.c",
+        "sha256": "484898c9fd580658b5fb024366aa4404d4db330697c5c3e2566cd73825c9fd7b",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-1.c"
+      },
+      {
+        "path": "forwprop-10.c",
+        "sha256": "0d5f306d089672c1c8f07fb129f91e60547bba07068b8e49b8e4a5e6421dce21",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-10.c"
+      },
+      {
+        "path": "forwprop-11.c",
+        "sha256": "09f94cb44243eae2cb6aaf5ed75b089a03e1308439411274355b0349ba090739",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-11.c"
+      },
+      {
+        "path": "forwprop-13.c",
+        "sha256": "c411964f41ac968acaaa220d8b0cd18041adfb47c645a194318633b729725bcf",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-13.c"
+      },
+      {
+        "path": "forwprop-14.c",
+        "sha256": "6ac082a23238c379dc4eb1470abb05bcccb978cbb6e813ed4ec580abeaa70e9e",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-14.c"
+      },
+      {
+        "path": "forwprop-15.c",
+        "sha256": "1599d5e6d5e3e73b1579a8786fd48173f69bfc8a4c7181e823137e294795ade3",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-15.c"
+      },
+      {
+        "path": "forwprop-16.c",
+        "sha256": "a16f85257cb004e032161dab2491d82825dd7ffaa85c775f1cf3c38d572d5116",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-16.c"
+      },
+      {
+        "path": "forwprop-17.c",
+        "sha256": "4a3f17b4d40420ee1c74db5f867ac920e3ded3eab38015452d1d1c6181204762",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-17.c"
+      },
+      {
+        "path": "forwprop-18.c",
+        "sha256": "c4626b4b01567901fafcf0823dc6b5222219ed97670eb09103925f3477b6fdc9",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-18.c"
+      },
+      {
+        "path": "forwprop-19.c",
+        "sha256": "81be60207f14ba365e5e600cd4d8c8b037ed0cec137342319be3eece9e8cea05",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-19.c"
+      },
+      {
+        "path": "forwprop-2.c",
+        "sha256": "fbe1a81b72757e025d6faf3591d4e7961a23cf1769808bb521ef7490389c4904",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-2.c"
+      },
+      {
+        "path": "forwprop-20.c",
+        "sha256": "dc6f53768ded57046be4ac31af4244f5a61e02589aeac5088fb59e7e062ab7f9",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-20.c"
+      },
+      {
+        "path": "forwprop-21.c",
+        "sha256": "4d24b0ccfaa89561b24ea10d40034b00e1aeab2ca9ce9366ed786ad0e3b9fe6d",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-21.c"
+      },
+      {
+        "path": "forwprop-23.c",
+        "sha256": "e9ae39cda6494e5d57c6d5b112c7bdef0e3c8d8840d540462808e2698afe74c2",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-23.c"
+      },
+      {
+        "path": "forwprop-24.c",
+        "sha256": "58af3418d66e5fb13d61fb512916f75d63410d666886a4a674431926386cdf11",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-24.c"
+      },
+      {
+        "path": "forwprop-25.c",
+        "sha256": "421e3d69bcb5921496dded47cbf1040e2ea5a9d92964b6bfc27909785ac4b1c0",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-25.c"
+      },
+      {
+        "path": "forwprop-26.c",
+        "sha256": "b99910a605b1cc25c09e1e9838d5cb38b3feea2f4d3d7eaeebb3434b751088a8",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-26.c"
+      },
+      {
+        "path": "forwprop-28.c",
+        "sha256": "9f59ba43b0164fdd452b33645e7335f6c1fb7d2a214cd794d5ec3da35fe11f80",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-28.c"
+      },
+      {
+        "path": "forwprop-29.c",
+        "sha256": "9b1e104ebfe06549809ef6a94e150557995f52e3d85a3fd0df710404683f6378",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-29.c"
+      },
+      {
+        "path": "forwprop-3.c",
+        "sha256": "1419380f1e8ea9bb31478ad1d03752d2d2ed983c30f4d5abdaa14585cb7d7214",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-3.c"
+      },
+      {
+        "path": "forwprop-30.c",
+        "sha256": "cd7b9366a677421839b75fae8ccbedee12b11ecbd513dd98fbbfbbbcd0fae254",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-30.c"
+      },
+      {
+        "path": "forwprop-31.c",
+        "sha256": "43ddbbaee5363f21f3180ed591c8b50520f88d204ee0433a8755d62b2a416026",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-31.c"
+      },
+      {
+        "path": "forwprop-32.c",
+        "sha256": "b54d205991f89640f09cd9fc44abfbe811ade1f1413db03a216b3dc052b153e4",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-32.c"
+      },
+      {
+        "path": "forwprop-33.c",
+        "sha256": "7484211ef794400099aa659ca3b7a261a9d5c31bf4f3f1456d7f61a08dbd406d",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-33.c"
+      },
+      {
+        "path": "forwprop-34.c",
+        "sha256": "170f8c83a331619eb117717d16c73feb4c95480448e118424c3119d323551b74",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-34.c"
+      },
+      {
+        "path": "forwprop-35.c",
+        "sha256": "d98c938343de06f30e9654d8f078c53902a79a74a03d30ec3b385fe9736607f4",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-35.c"
+      },
+      {
+        "path": "forwprop-36.c",
+        "sha256": "5cf13da6356525d06a46827ae66407fc9fd81693eb66309b9daf2802cedf38f0",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-36.c"
+      },
+      {
+        "path": "forwprop-37.c",
+        "sha256": "d721c6cbb438a087f9bea87641fb4807967a7c8e969cfc6809638d5fa2176e50",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-37.c"
+      },
+      {
+        "path": "forwprop-38.c",
+        "sha256": "ebf82a35f7818145b1bf7c7cea0e5971c252b9781e39c0ce60497e8ac970f3d4",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-38.c"
+      },
+      {
+        "path": "forwprop-39.c",
+        "sha256": "344e66f82722a6ee8df184e8820becdd7f2242b902cde9c0db2563e898ce20d8",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-39.c"
+      },
+      {
+        "path": "forwprop-4.c",
+        "sha256": "1f381c0318d2f9ee9def38bfbe333ee74789187c5ea232cfe0cf23059ebe7784",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-4.c"
+      },
+      {
+        "path": "forwprop-40.c",
+        "sha256": "fb51b6077bc7ef107cd8743a7772fffdf5459124fb49892598d8f6ab0d52c3d9",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-40.c"
+      },
+      {
+        "path": "forwprop-41.c",
+        "sha256": "4b4b393106ebe312306094eb291f24d11ab314a679450a99b3b9b6b390f791a3",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-41.c"
+      },
+      {
+        "path": "forwprop-43.c",
+        "sha256": "b0e1cb1e41623a48d7eec4f768609bf7da057e08d7595c9d59ede6f2785c2bfe",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-43.c"
+      },
+      {
+        "path": "forwprop-44.c",
+        "sha256": "8d42e8609a3acea63a6f374128902babd507301fbf40fec88cd13c7ba79fac58",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-44.c"
+      },
+      {
+        "path": "forwprop-45.c",
+        "sha256": "a88ac0a522e1b5e0b35a8f2b879e8bd7d850b191226d818609a90dd6dcd11b91",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-45.c"
+      },
+      {
+        "path": "forwprop-46.c",
+        "sha256": "900f2879b0f2305850382fb021a310be144d282130bd2c5a77f68aee298a8623",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-46.c"
+      },
+      {
+        "path": "forwprop-6.c",
+        "sha256": "e5475167f227b1821121d8cfb737735310caf7d234cbab9e3244d9dac7f53221",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-6.c"
+      },
+      {
+        "path": "forwprop-7.c",
+        "sha256": "a6eec09bfde97af615e7b331e50e1653b0a1714d74a916bac68db0984d959189",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-7.c"
+      },
+      {
+        "path": "forwprop-9.c",
+        "sha256": "3bbe7befc3884751bc2334cef656309e5a4770898054b7873f1b8ef3b065e75a",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-9.c"
+      },
+      {
+        "path": "forwprop-pre-incr-cmp.c",
+        "sha256": "6c7b2870df96f9a2b88d9465d1cc6ef4a08a06490ebe40af94b958d27d0cfaa8",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-pre-incr-cmp.c"
+      },
+      {
+        "path": "forwprop-vec-cond-float.c",
+        "sha256": "48b38085d576bbc7eee554fad6acd75d3dce519e387ada193f32a10524a9f57e",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/forwprop-vec-cond-float.c"
+      },
+      {
+        "path": "fp-trapping-and-1.c",
+        "sha256": "7c2185c92fdf46a80edc00ac3b48b6cb1251ec294b3275d4960dc02b58bde723",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/fp-trapping-and-1.c"
+      },
+      {
+        "path": "integer-addr.c",
+        "sha256": "2135d8ab72a33233c6e9554658824f8de448d441333da488e375d8d0dc565db7",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/integer-addr.c"
+      },
+      {
+        "path": "ior-cmp-xor-1.c",
+        "sha256": "230d389f923834faf7dbc1e53e3d832511dd4685fbabd14392163fe1c5cedbfa",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/ior-cmp-xor-1.c"
+      },
+      {
+        "path": "ior-range-test-1.c",
+        "sha256": "bfd123756e0fc57be46ff522e2c6d183079f0a33044dda5ce2a1091aea5b1b4e",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/ior-range-test-1.c"
+      },
+      {
+        "path": "ior-range-test-2.c",
+        "sha256": "0a0482754e25348144d5748897795ea6bd3a043049212107688d6119f20ade2a",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/ior-range-test-2.c"
+      },
+      {
+        "path": "ior-range-test-4.c",
+        "sha256": "f402bf4254989a68c84025c58fa710687875a8ee46643a13fda663513a45dc69",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/ior-range-test-4.c"
+      },
+      {
+        "path": "ivopt_mult_1g.c",
+        "sha256": "bc94beab4c34d4cb0ab6b482d2a16a3196267d34f2d28ce7715da28d1444dc30",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/ivopt_mult_1g.c"
+      },
+      {
+        "path": "ivopt_mult_2g.c",
+        "sha256": "048ede7226da3448a5f4e7a39be6421d779a7c4f2094ae2a398e1cd5ca8964c9",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/ivopt_mult_2g.c"
+      },
+      {
+        "path": "ivopt_mult_3.c",
+        "sha256": "2ae5b4ab2384182f9f61d714e1a32b160ce65de30dba5ef6429fcb32e89d19d8",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/ivopt_mult_3.c"
+      },
+      {
+        "path": "long-mul-boundary-64.c",
+        "sha256": "33b880513bfb51fcfa35a26879577ce55c1c7ae678fc8e751c4908defc6e2cdc",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/long-mul-boundary-64.c"
+      },
+      {
+        "path": "long-mul-boundary.c",
+        "sha256": "443dd46f7be57335562e8078d7d04acae968544d95b09c223c4ae6c81f245e42",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/long-mul-boundary.c"
+      },
+      {
+        "path": "long-mul-carry.c",
+        "sha256": "fa3eedf5f4b812786cfb4aade6a79c2b6485e1e80696227b24bf6310123f4613",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/long-mul-carry.c"
+      },
+      {
+        "path": "long-mul-chain-cse-128.c",
+        "sha256": "91df7e9b388ced4e865c00c892e7ac8326a304ec4aecd2d0c003fc99c56e61f7",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/long-mul-chain-cse-128.c"
+      },
+      {
+        "path": "long-mul-chain-trunc-128.c",
+        "sha256": "5e8d16871874b31567a98b33f8e81f895d242a7c19fae06ae190c47e63a3ca42",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/long-mul-chain-trunc-128.c"
+      },
+      {
+        "path": "long-mul-extra-addend.c",
+        "sha256": "ff9b976aa01e036b01dfde59c6d3e7aeddaf0bb3586670866a170abfc76a6c76",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/long-mul-extra-addend.c"
+      },
+      {
+        "path": "long-mul-ladder.c",
+        "sha256": "f629941f8634b1bfce913737a208b781b0448b7ca6153ac5c57d7bbbf7784542",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/long-mul-ladder.c"
+      },
+      {
+        "path": "long-mul-low-plus.c",
+        "sha256": "088d426bdef21ea02d7b0b509ade437b6ff67283f5609b2f9135cadb6f038397",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/long-mul-low-plus.c"
+      },
+      {
+        "path": "long-mul-partial.c",
+        "sha256": "e2d2ab30b8ef11a13271046ef0d41255564ce6d6c3eae5ced4892ef85e73cf21",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/long-mul-partial.c"
+      },
+      {
+        "path": "long-mul-two-carry-1a.c",
+        "sha256": "9cac6aab6e90d3846fd1fcbf6c5817cbeb8ded3c49d5a605864152a918af7691",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/long-mul-two-carry-1a.c"
+      },
+      {
+        "path": "long-mul-two-carry-orient.c",
+        "sha256": "597611194157f903b81292ccbc908c596eaefbaf26e2ac25f4e5b2a3792768ab",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/long-mul-two-carry-orient.c"
+      },
+      {
+        "path": "long-mul-two-carry.c",
+        "sha256": "de19ca179e81020574225d2e6082f6246365be07360a655cf843128dff28f401",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/long-mul-two-carry.c"
+      },
+      {
+        "path": "loop-im-shift-1.c",
+        "sha256": "060626d6d88902386abfd81bc4995180857b9c4a171e2f69514313fdab9c091d",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/loop-im-shift-1.c"
+      },
+      {
+        "path": "loop-im-shift-3.c",
+        "sha256": "cadf8996b4f1f0242610e62a6e5cc87f29bb3331742cb1a64edd3c97c050ba7d",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/loop-im-shift-3.c"
+      },
+      {
+        "path": "loop-im-shift-4.c",
+        "sha256": "b82cd115bbe9271750bfd7fbb3199f48d6de75b8aac341bdbb62aad03083ac6e",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/loop-im-shift-4.c"
+      },
+      {
+        "path": "loop-im-shift-5.c",
+        "sha256": "8ffff6ee45110b8462af68b3bec969aa0fa6824a488fed30ff597626aaf300b8",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/loop-im-shift-5.c"
+      },
+      {
+        "path": "loop-im-shift-6.c",
+        "sha256": "999e61735d058d74d72d6261e7af6b36392a815c64671223984c4ebd8c286ff2",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/loop-im-shift-6.c"
+      },
+      {
+        "path": "lowbit-cmp-1.c",
+        "sha256": "a6eaed2a654ecec14a8cd14cb2dfb7ea7d0baba029e86f26135a9ff82c735b0f",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/lowbit-cmp-1.c"
+      },
+      {
+        "path": "lowbit-cmp-2.c",
+        "sha256": "f8c6617e90e8ed7767da6f2152c6e8b816fa9038f5f1569aaf71ae7811fe75d4",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/lowbit-cmp-2.c"
+      },
+      {
+        "path": "lowbit-cmp-4.c",
+        "sha256": "d9fde735eae886010eb7a79c946928fd6c4e2bf700c9330acfab0668f6ac2c21",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/lowbit-cmp-4.c"
+      },
+      {
+        "path": "maskcmp-1.c",
+        "sha256": "1b91583d9cdbc75a2bc756fd68e39aa802e63006242bdbaf3c1c85d32986f3f4",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/maskcmp-1.c"
+      },
+      {
+        "path": "maskcmp-overflow-1.c",
+        "sha256": "c12c9f338d27f1df2284605392ef48e7c04ee7fac7f4e2565c54b1050f113586",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/maskcmp-overflow-1.c"
+      },
+      {
+        "path": "maskcmp-overflow-2.c",
+        "sha256": "32a2990cf898153d60da9e11faf3c2399914c25ea96e37a6a2e010d1e860b15c",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/maskcmp-overflow-2.c"
+      },
+      {
+        "path": "match-bit-extract-shift.c",
+        "sha256": "d711337543385801a372b7f54acb4c743679555eb5395d16cd6903a35b787530",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/match-bit-extract-shift.c"
+      },
+      {
+        "path": "max-bitcmp-1.c",
+        "sha256": "8edd8ec808b424e6ab3705222df90ee5445e16d37cee3f7ce794954e851043e9",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/max-bitcmp-1.c"
+      },
+      {
+        "path": "minmax-offset-absorb-1.c",
+        "sha256": "58901e0345c9eb50887fd7f94ae419b5acc5cf3d8f7a80addb116cafdd06d0f4",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/minmax-offset-absorb-1.c"
+      },
+      {
+        "path": "minmax-offset-absorb-2.c",
+        "sha256": "be04f5c009b19fd2f9df9c48ae6b4889fcbd498c2a81eb8117dfb2d088d8139f",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/minmax-offset-absorb-2.c"
+      },
+      {
+        "path": "mulcmp-1.c",
+        "sha256": "8cfc179a87fe832f4784acf1c1bd40f918721e1132f0387cf4752bc5ad4767e3",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/mulcmp-1.c"
+      },
+      {
+        "path": "muldiv-1.c",
+        "sha256": "96449d7cf36b10f30c2d6a0acd3dac25d21a27d16bb563de7df37da8f7f8688b",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/muldiv-1.c"
+      },
+      {
+        "path": "muldiv-2.c",
+        "sha256": "d12acf7aa55e3419df2014da37833e15b50bb5483a73119dea425940b21f250e",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/muldiv-2.c"
+      },
+      {
+        "path": "mulexactdiv-1.c",
+        "sha256": "ba9eea7a00a5838e6cadfc15214ac647d6600ded1a8f7ad67abfa8d089d3f013",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/mulexactdiv-1.c"
+      },
+      {
+        "path": "mulexactdiv-2.c",
+        "sha256": "384daea284fefe4a510d8c3f632c9852a7ed1bb1bdb08ee8c2f984d5d5000c32",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/mulexactdiv-2.c"
+      },
+      {
+        "path": "mulexactdiv-3.c",
+        "sha256": "790cea82ce31815d1a7bad690d2d0419a2d2eccdfdcfc86f905f2e22b7074c25",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/mulexactdiv-3.c"
+      },
+      {
+        "path": "mulexactdiv-4.c",
+        "sha256": "d64a8fc6ca42ab9041e4c6efc8bff985c7f10aee47a99e93276d9ac6fc8fc63e",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/mulexactdiv-4.c"
+      },
+      {
+        "path": "mulexactdiv-7.c",
+        "sha256": "b005399217aee5891e9f3768fb2921b17ac670c81b72c8544d032064d29d40c9",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/mulexactdiv-7.c"
+      },
+      {
+        "path": "mulexactdiv-8.c",
+        "sha256": "2eab90999e59874d349c7ca64041363461b02d36b04249985e136531490cc780",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/mulexactdiv-8.c"
+      },
+      {
+        "path": "mult-abs-3.c",
+        "sha256": "2c5c65d5dfb62cd09897b9955769d5f566619abb0f6683833de34638fe85361c",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/mult-abs-3.c"
+      },
+      {
+        "path": "mult-abs-4.c",
+        "sha256": "4597d78f35781c9e25c51d8b732b0cac522cfd1887fcca0658b19ee3cf634328",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/mult-abs-4.c"
+      },
+      {
+        "path": "mult-abs-5.c",
+        "sha256": "40db2eda6aa2eb140d3e789a72e4e4d5f9bbb6f29523b342d43822b968363bcd",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/mult-abs-5.c"
+      },
+      {
+        "path": "mult-cmp-range-1.c",
+        "sha256": "9de4209037dccf03ef53ce8c2dc6762c286c004256c6f353a498b080fc90b6b9",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/mult-cmp-range-1.c"
+      },
+      {
+        "path": "multcmp-1.c",
+        "sha256": "c9b914e5925efd2ec301fbcdc7d2de26bc92744626c778d07e529ba5d560fde7",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/multcmp-1.c"
+      },
+      {
+        "path": "multcmp-2.c",
+        "sha256": "f9ee22dcdbcd0318a5d5bfdb5e13b6ed9727e55fc0b88fa8e315c23e3ca5c3da",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/multcmp-2.c"
+      },
+      {
+        "path": "narrow-short-eq.c",
+        "sha256": "812fc19747c6ec63090e72df16e664a55d7976f315a59ab88b3b6c7bdcb4bd9b",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/narrow-short-eq.c"
+      },
+      {
+        "path": "noreturn-1.c",
+        "sha256": "508199fbca2e64aec2f90c144e8decdc8debe98fcd55b06e8e8a510a0353f6ec",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/noreturn-1.c"
+      },
+      {
+        "path": "operand-equal-1.c",
+        "sha256": "acfd873759a91dffc00b2bb83a0e955b59801f2264ce98da012892d7359a484f",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/operand-equal-1.c"
+      },
+      {
+        "path": "phi-factor-binary-1.c",
+        "sha256": "0e85f563a5145b2f0fe22aadcd90d7a0660932f26016f37895728e77a169c91b",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/phi-factor-binary-1.c"
+      },
+      {
+        "path": "phi-factor-binary-2.c",
+        "sha256": "853f22e8b1b6b4b09d85c7d47e00ecbc3bef1910896f9a69847a9e0710a4cff3",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/phi-factor-binary-2.c"
+      },
+      {
+        "path": "phi-opt-factor-1.c",
+        "sha256": "6b2e8444a7e4b0c88b4ce56e3c5842a3ed8993e96f86ebba213190d8eff44e3a",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/phi-opt-factor-1.c"
+      },
+      {
+        "path": "phiopt-neg-bool-mask-1.c",
+        "sha256": "59b94f6ac55c71a02956e5fad519ffe5efa79a184ec5dcbdf11b2640d909a03c",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/phiopt-neg-bool-mask-1.c"
+      },
+      {
+        "path": "phiopt-neg-bool-mask-2.c",
+        "sha256": "e3a8665637895b75b1ffa1ce36461985af33b8f196b0a42d7c9d428359eef02c",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/phiopt-neg-bool-mask-2.c"
+      },
+      {
+        "path": "popcount-bitnot-arith.c",
+        "sha256": "559a1969b0216366b04f38d09886353603adc8f5438576f82309e8c3d72c67f1",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/popcount-bitnot-arith.c"
+      },
+      {
+        "path": "popcount-bitnot-vec.c",
+        "sha256": "b5da3093a4b45dd0efb9d9bf5c4debd95d489945dbbb2520ad2bfbab33947be9",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/popcount-bitnot-vec.c"
+      },
+      {
+        "path": "pow_fold_1.c",
+        "sha256": "a5015b1524313db6cc52d28edb15b69902dd6e725fcc9688747cd79de63303c2",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/pow_fold_1.c"
+      },
+      {
+        "path": "pr104292-bitint-trapv.c",
+        "sha256": "5af6aa13a2651a97b8c9f41c569cd3ca1365e158ec09c9e3088a3d0f40f05ab6",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/pr104292-bitint-trapv.c"
+      },
+      {
+        "path": "pr104292-bitint-unsigned.c",
+        "sha256": "0d1df0ac2f9ff6d8b8ef6865b2dd2a8bd574ab3d44b4495dda1aada9b4169721",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/pr104292-bitint-unsigned.c"
+      },
+      {
+        "path": "pr104292-bitint-wrapv.c",
+        "sha256": "675e408b75d6e101844097b441ffeee7f9d2dc474ad84fe24c0373384b23a626",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/pr104292-bitint-wrapv.c"
+      },
+      {
+        "path": "range-isnormal.c",
+        "sha256": "7b469ac8fd451f90076b8e2c98ed05adcae5c2ab216c2dad6ca760e9ae6dcbaa",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/range-isnormal.c"
+      },
+      {
+        "path": "reassoc-1.c",
+        "sha256": "5fa08c79152a19c3d031a419256ce6bd877032bbd99487f465fe99ecfc92c9ac",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-1.c"
+      },
+      {
+        "path": "reassoc-10.c",
+        "sha256": "2486edc4abafa67ba729d2903d6d7e639b4d9c98a56da2b8c2544c454f029b43",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-10.c"
+      },
+      {
+        "path": "reassoc-12.c",
+        "sha256": "c89727e5820b37a64ae577843a6051a56172d583c37f14fd61b06bbf2b158dcb",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-12.c"
+      },
+      {
+        "path": "reassoc-15.c",
+        "sha256": "3901803ddf9bc2215c57bb6f0c5b9b9754d3d46abe2bbe6da7e078578820076b",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-15.c"
+      },
+      {
+        "path": "reassoc-16.c",
+        "sha256": "6c354ce4cafe764d7c8987e775c5f3b5deac1993b32f762ae02534a5a9d51ecc",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-16.c"
+      },
+      {
+        "path": "reassoc-18.c",
+        "sha256": "4cfbcd63872aaf07e61f287166d81e63498967fba83fff63c7cee141381e8a5f",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-18.c"
+      },
+      {
+        "path": "reassoc-19.c",
+        "sha256": "0653c141bfa6cf48d77f1816126d954cd1c219a1ac964d8dafae02d385115710",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-19.c"
+      },
+      {
+        "path": "reassoc-2.c",
+        "sha256": "ed85292a424865926281599b8fc336a903000d3a6e872c9137775b35151ae1a9",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-2.c"
+      },
+      {
+        "path": "reassoc-20.c",
+        "sha256": "221cfa7355bfa968c3af54fcf7aa68493e2dfe71c2fe3ca578276c5fee35d00f",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-20.c"
+      },
+      {
+        "path": "reassoc-21.c",
+        "sha256": "939b4fbfb7ab44c9beecdf20bcce70a3a0d3ea0da755565ff51702725ca7b55d",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-21.c"
+      },
+      {
+        "path": "reassoc-22.c",
+        "sha256": "a43e15b55c7425d42659adaffa1cddf8211a7414f59917dc294bb2c88d8b1038",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-22.c"
+      },
+      {
+        "path": "reassoc-23.c",
+        "sha256": "7a45e1c70b187d2bad1030114637fe7373a0dfeaa3909cdee6bca41408af46f6",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-23.c"
+      },
+      {
+        "path": "reassoc-24.c",
+        "sha256": "f90b656703db8b53a274d6da4bceef5b3f25006f6e8ac4c80324899f50773ac2",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-24.c"
+      },
+      {
+        "path": "reassoc-25.c",
+        "sha256": "cb424fbd46d26047abc9caa81559d55c3b7675cea0ffffecc54382fd7b0fedb3",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-25.c"
+      },
+      {
+        "path": "reassoc-26.c",
+        "sha256": "10bb07e6243908a8de3305885a80fe8f8b9fd52a5c81d958e2a98e33289c6edd",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-26.c"
+      },
+      {
+        "path": "reassoc-28.c",
+        "sha256": "bcc00bcd4f85115895955be73f4481630b9b5c27f4acdf97d36ef78e02a08733",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-28.c"
+      },
+      {
+        "path": "reassoc-29.c",
+        "sha256": "3139533c45db6e9e1cf8d78bc7a946bbed9084ecef5209680921cba20bcd6964",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-29.c"
+      },
+      {
+        "path": "reassoc-3.c",
+        "sha256": "61565db660fba81bf21284283b6865ab6ab2be50e5fd4170419b690f25ac597d",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-3.c"
+      },
+      {
+        "path": "reassoc-30.c",
+        "sha256": "539083c8daf3d9cb245d41dd692d7a0886bc50643858d861802fb3ea45161634",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-30.c"
+      },
+      {
+        "path": "reassoc-31.c",
+        "sha256": "f407f0809af2caa10e2ccd48a179d3c15c1812b9b67af772b4307c0daf2acdd1",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-31.c"
+      },
+      {
+        "path": "reassoc-32.c",
+        "sha256": "9c09321228d11a1162101527d415a676d1c3fd681f03f7f3007d2b3bb183f5fd",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-32.c"
+      },
+      {
+        "path": "reassoc-33.c",
+        "sha256": "9b80b4221fffc162f25838d05b02b75ddea48d372d667bbdeafc681eba2f521a",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-33.c"
+      },
+      {
+        "path": "reassoc-34.c",
+        "sha256": "2a9df8a0c603f302519b4935022613ce3d8d4a627ab753b7f5bea43495be05d3",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-34.c"
+      },
+      {
+        "path": "reassoc-35.c",
+        "sha256": "1a1e170f84dac7e54101c113eab48a801b58c22f3df5644cfe88d736a9a9ccc0",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-35.c"
+      },
+      {
+        "path": "reassoc-36.c",
+        "sha256": "2b60e0a75491b4c7265e7e44e8c9ff7b6da6e485c0c89cc309147142b9df6147",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-36.c"
+      },
+      {
+        "path": "reassoc-37.c",
+        "sha256": "97ee98bceae4e07f27f74c12f74979af84cf78b046103468da3e50a974541ce7",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-37.c"
+      },
+      {
+        "path": "reassoc-38.c",
+        "sha256": "fab1ce536e9014cf5a0ccd4db0cc3033ab20040b2414dc588d729105f5b39071",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-38.c"
+      },
+      {
+        "path": "reassoc-39.c",
+        "sha256": "134509095a758b07cb4797d1f67b44ec3cbdda03367b4b52b28ab1b2e60a5b3c",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-39.c"
+      },
+      {
+        "path": "reassoc-4.c",
+        "sha256": "8a99cdf4f3eb488b93d446155c317466bb0dc66d26e6c0b29e83bb46c246ba7a",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-4.c"
+      },
+      {
+        "path": "reassoc-40.c",
+        "sha256": "a6b502c3306327a577b9fbb0628d9632617cb66ed30458d5f413abcf39dba710",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-40.c"
+      },
+      {
+        "path": "reassoc-41.c",
+        "sha256": "d60d44a2b35db913dc417684b57082ae50a3c4ca43108c10c19259110be809a4",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-41.c"
+      },
+      {
+        "path": "reassoc-42.c",
+        "sha256": "07657b1b067bc4a592ff5217944e1a22259624981a1df7847e60cf942c1aaff8",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-42.c"
+      },
+      {
+        "path": "reassoc-43.c",
+        "sha256": "b733c4feb47e668bf3ad8e06e2f5196fa8d6bab66c29ada992575e61259e95c1",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-43.c"
+      },
+      {
+        "path": "reassoc-44.c",
+        "sha256": "cba20b4886942615a1f72a453332a4166e7c2264392b1ccee1206bb0c5e53de7",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-44.c"
+      },
+      {
+        "path": "reassoc-45.c",
+        "sha256": "99840618a577af16f3810e5f4fba5010d3ecddeef06ebb862ee3ffe653448ea3",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-45.c"
+      },
+      {
+        "path": "reassoc-46.c",
+        "sha256": "d80835fc38484c02058922be2ce8439fdbfe6c42dc274cf4b115ac2eb33cdaa1",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-46.c"
+      },
+      {
+        "path": "reassoc-47.c",
+        "sha256": "5d9389356c3166ae0d8f0331f192431aaae20369909534a653c3019131f52cd9",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-47.c"
+      },
+      {
+        "path": "reassoc-49.c",
+        "sha256": "1f7af55a064602476153b60d6d566da335c20a8ef13add93b4fd3b474b66c6a2",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-49.c"
+      },
+      {
+        "path": "reassoc-5.c",
+        "sha256": "9999ec91012b38ff9dd63bbb0b3f87b3c661a9a562caeac5767de7aa4f7b8426",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-5.c"
+      },
+      {
+        "path": "reassoc-50.c",
+        "sha256": "0d27104803377be5db5ac1f280994a5adf95995d491d645d426256c83743261f",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-50.c"
+      },
+      {
+        "path": "reassoc-51.c",
+        "sha256": "5a2e804685ff326c50498d6122eb2ff4caa4cf3532335aac66662b0f27e5a723",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-51.c"
+      },
+      {
+        "path": "reassoc-52.c",
+        "sha256": "4dff76c59877fb4d101b3a7f922ae903cd52bb034e50ea723eebc959fb2eafe1",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-52.c"
+      },
+      {
+        "path": "reassoc-53.c",
+        "sha256": "2ebc0739a40b78cfd923083f678f99a88e1b0f64ae5580bb68231520111f58b5",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-53.c"
+      },
+      {
+        "path": "reassoc-54.c",
+        "sha256": "c589cd12b8f16ff4598e545de1c26de303e45c54391f02e4ca1cbdc8618591c4",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-54.c"
+      },
+      {
+        "path": "reassoc-56.c",
+        "sha256": "ae87dc95350537dcdeec011999820ebe7ad967db52b624f832424c785e3559ac",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-56.c"
+      },
+      {
+        "path": "reassoc-6.c",
+        "sha256": "b5e53503eb6ef3f1904c47ab3be7d697ccfbe6b0bc05392f6709ceb057da1fac",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-6.c"
+      },
+      {
+        "path": "reassoc-7.c",
+        "sha256": "0c3a2437b97d158b30d0ef6ae6e90c1baa660dfb1a3172b6dca5c2d53f2d5232",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-7.c"
+      },
+      {
+        "path": "reassoc-8.c",
+        "sha256": "180abe2f653dfd47f91c965d17b78b7da6f6c04919f6934b0f8d4e01b2dd5ffb",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-8.c"
+      },
+      {
+        "path": "reassoc-9.c",
+        "sha256": "aa0cfe3f534992a53a6e9a1106b9e0136a63cf7567219f3ed50079e0325156f5",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/reassoc-9.c"
+      },
+      {
+        "path": "recip-mult-div-1.c",
+        "sha256": "27daecde2bbf6ca21d5fed00e53ab886d07c73d287c702115679c871d323511e",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/recip-mult-div-1.c"
+      },
+      {
+        "path": "recip-mult-div-2.c",
+        "sha256": "25bc824a669164bac481e850b48b3096982a3c6367dc69f13dc85e5eb13949c2",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/recip-mult-div-2.c"
+      },
+      {
+        "path": "round-up-ior-1.c",
+        "sha256": "ff0949c48cb0388d777de29df4a944becdcff0be2ac25abc734a031b3ae52de2",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/round-up-ior-1.c"
+      },
+      {
+        "path": "round-up-ior-2.c",
+        "sha256": "0bf22a8719523f5ffc5cd0a06df7d1d43f8cf34370cd9c1d197097daf4df60eb",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/round-up-ior-2.c"
+      },
+      {
+        "path": "sext-bitint-1.c",
+        "sha256": "014fbb6fdb3c22e90ee9bdca6f099b7343116f9279cd1cc0eb8a65229f26a48a",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/sext-bitint-1.c"
+      },
+      {
+        "path": "sext-xor-1.c",
+        "sha256": "92d394ee446a7a9dfb41335ac8eae080e72c68e1c1bf1b7f97f24a2096576f64",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/sext-xor-1.c"
+      },
+      {
+        "path": "shift-drops-bitop-1.c",
+        "sha256": "1a71e9499c044dda434bfb7f246d65b6a1906d07e17fcabfc6d68f8f18783fb3",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/shift-drops-bitop-1.c"
+      },
+      {
+        "path": "shift-drops-bitop-2.c",
+        "sha256": "9aaed1c049e69a80a9742cd2d37320b1e663d96062d2c93dff9afafe440abfe1",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/shift-drops-bitop-2.c"
+      },
+      {
+        "path": "shifts-1.c",
+        "sha256": "9163d51097b66fcf90581c166ff0acbe83a93b065daee91f8bed1eb3c1cff082",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/shifts-1.c"
+      },
+      {
+        "path": "shifts-3.c",
+        "sha256": "aa00a54391994bf1746f88c5a0ae7ad5128a4ec17e882622023b6e6240337e67",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/shifts-3.c"
+      },
+      {
+        "path": "shifts-4.c",
+        "sha256": "296e7fb87aa06f159fe5855e8432cee17ff24284b2a2a243c19ef289d256b7b6",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/shifts-4.c"
+      },
+      {
+        "path": "shorten-1.c",
+        "sha256": "3c49f7d7260e8976f021e2534f748acd937d6d449f59b0a13baa32b24dda33a6",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/shorten-1.c"
+      },
+      {
+        "path": "signbit-1.c",
+        "sha256": "e79456bf1aa1aab69956512d09ea20bc28ea54341fd13f6253b16cfd3febccae",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/signbit-1.c"
+      },
+      {
+        "path": "signbit-4.c",
+        "sha256": "d5aa5dc678cea4f25645de4f71f5570b359be8eaa9ffa4af61ad0343b9cb5565",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/signbit-4.c"
+      },
+      {
+        "path": "ssa-store-ccp-1.c",
+        "sha256": "fe1ad7170baadef7765bf194ceb703f057bff9ad017ad098bb0f820f23936869",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/ssa-store-ccp-1.c"
+      },
+      {
+        "path": "ssa-store-ccp-2.c",
+        "sha256": "f0752a70035b7c737f82bffc5ad5c49e3b383761debdbbf59b9bddf99184bf09",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/ssa-store-ccp-2.c"
+      },
+      {
+        "path": "ssa-store-ccp-3.c",
+        "sha256": "7d0c2d9fa48228d04a003a4ab07bb06ebb6fec40866a5964baa4bcdbe8c78d27",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/ssa-store-ccp-3.c"
+      },
+      {
+        "path": "ssa-store-ccp-4.c",
+        "sha256": "b85297bed73967041349c27220603d5fb33362a126a2b3b32fc1485bd53a6e93",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/ssa-store-ccp-4.c"
+      },
+      {
+        "path": "ssa-thread-abnormal-phi-1.c",
+        "sha256": "76a44143ee3467781113147a7c6e762503df9f64e761d08aaedffbd6a668db10",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/ssa-thread-abnormal-phi-1.c"
+      },
+      {
+        "path": "ssa-thread-abnormal-phi-2.c",
+        "sha256": "33b404cdcfbf9b051fb409b27d73dc5bd0ef76e1ac5f177002374463d6685612",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/ssa-thread-abnormal-phi-2.c"
+      },
+      {
+        "path": "subcmp-1.c",
+        "sha256": "22462509a1064edf912e9799820afb274380ccfd285c521dca1ec28a15b3ea06",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/subcmp-1.c"
+      },
+      {
+        "path": "umax-sub-1.c",
+        "sha256": "89fbec85f2360706d97a4cb590eb6ba6fc841dbf60320da8a48c02d80af89392",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/umax-sub-1.c"
+      },
+      {
+        "path": "vec-mask-zero-1.c",
+        "sha256": "1f7c524a4d8cdcc512b15b74967f9c0312459874780ef5572be3b03c7b74b2fc",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/vec-mask-zero-1.c"
+      },
+      {
+        "path": "vector-1.c",
+        "sha256": "a586ea82b5183389b9920e3cb220600d306f8d8bf9a43f091cd7c3659046315b",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/vector-1.c"
+      },
+      {
+        "path": "vector-11.c",
+        "sha256": "c1ccf58de489973f47bd1f1cc0baa23de3114c53bef03b6606fbe5680766d908",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/vector-11.c"
+      },
+      {
+        "path": "vector-2.c",
+        "sha256": "f8df7371bea6dbc9da2711283d35223c55aaa3fb79313979768eee576762aa82",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/vector-2.c"
+      },
+      {
+        "path": "vector-3.c",
+        "sha256": "e59b79b889ee274f749d0c71236e12f82a5c7d48e5017cb00da5697496d45654",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/vector-3.c"
+      },
+      {
+        "path": "vector-4.c",
+        "sha256": "315f9e7747891c1f63312287ed4b01a7cfad9facc26db874f0a770335a5c28f2",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/vector-4.c"
+      },
+      {
+        "path": "vector-5.c",
+        "sha256": "fe60124427d9cf36902b0acdf8015fab19e2ffeceb5e412fdac6d777bfdec52e",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/vector-5.c"
+      },
+      {
+        "path": "vector-7.c",
+        "sha256": "ca5c68f05c40b7eabd375d1e6642b5c50ef0746f069c1182ab701f344630893d",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/vector-7.c"
+      },
+      {
+        "path": "vector-8.c",
+        "sha256": "66e460c628a54f41baa76256cdf10c0326dff0a26bfba3af0048444aae4d32b3",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/vector-8.c"
+      },
+      {
+        "path": "vector-9.c",
+        "sha256": "aa6e3880d77d4f74cfe859986f29cae96ce6862437f213824e55ebb106a335e9",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/vector-9.c"
+      },
+      {
+        "path": "vrp-cmp-sub-1.c",
+        "sha256": "25a12de8aa7c3ebcc735beb9b4b55cd9a9ffbcc0a2c3e47398dc9b6f38d635e8",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/vrp-cmp-sub-1.c"
+      },
+      {
+        "path": "vrp-cmp-sub-2.c",
+        "sha256": "dea8ee58e76fdaaa3ee5b65c8825f193a4d7975834d31f9e63085e93a6e3c110",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/vrp-cmp-sub-2.c"
+      },
+      {
+        "path": "vrp-cmp-sub-3.c",
+        "sha256": "a5a1e8f1a51c6b0b74d01d6980c3a4c5bba442063be72f0e093af9ae2dd53246",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/vrp-cmp-sub-3.c"
+      },
+      {
+        "path": "vrp-cmp-sub-4.c",
+        "sha256": "918aa69be7e64f57b94c4a4f95c2c647967d3d0d64266b265962a67dae4c5810",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/vrp-cmp-sub-4.c"
+      },
+      {
+        "path": "vrp-cmp-sub-5.c",
+        "sha256": "78cd3fd33433011365b0abd9d37bff4f00d508913f3a4a9a884a2c59eb1d917b",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/vrp-cmp-sub-5.c"
+      },
+      {
+        "path": "vrp-cmp-sub-ptr-1.c",
+        "sha256": "bc53a8083553f257e3c075e8773b5e662e21223ffa5a10153b43aa4fb6e3283d",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/vrp-cmp-sub-ptr-1.c"
+      },
+      {
+        "path": "vrp-float-signbit-1.c",
+        "sha256": "5831612ef859ea37cb5970ebda9eb29de8f8b7f20abab7b4866198a0c825e545",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/vrp-float-signbit-1.c"
+      },
+      {
+        "path": "vrp-float-signbit-2.c",
+        "sha256": "9a679fd31a39dee2e7e6f5090d577fb73384b7cb28264034c3ffa86321322b34",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/vrp-float-signbit-2.c"
+      },
+      {
+        "path": "vrp-mult-nonneg-2.c",
+        "sha256": "f6ed50a6588ab70beacb1cd9da27d53cb6c01e134129cf4aabe38fadd04f3969",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/vrp-mult-nonneg-2.c"
+      },
+      {
+        "path": "widen-mult-const-1.c",
+        "sha256": "5bdad0c735ecd3ec3a6e8ade58bfd66bfb0289a1ac677587c23038543faf1fa4",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/widen-mult-const-1.c"
+      },
+      {
+        "path": "widen-mult-const-2.c",
+        "sha256": "ed26e026b9cc05c03b22f565a412e6ecd2a257d4be082e292c7b9c3abf191648",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/widen-mult-const-2.c"
+      },
+      {
+        "path": "widen-mult-const-4.c",
+        "sha256": "351064e1febcaf80aaa5a13d5b8a32010fe5be3ed4a030cf04c0d3bf9174b25e",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/widen-mult-const-4.c"
+      },
+      {
+        "path": "widen-mult-const-5.c",
+        "sha256": "67eff5c87878eb6ee058615588934da1918efa62ae885d90c1e127ac5cd9e227",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/widen-mult-const-5.c"
+      },
+      {
+        "path": "widen-mult-const-6.c",
+        "sha256": "1d1758ccfab73cbeff91a6542d97301765f0c4bc7c727faebea930063e89d55b",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/widen-mult-const-6.c"
+      },
+      {
+        "path": "widen-mult-const-7.c",
+        "sha256": "505939984254567bfb598f94f5610bcbbb566e83442839c607c66b333c780d7a",
+        "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/47ed7821b813d0b1e0bf876bcc62d607c5519bf2/gcc/testsuite/gcc.dg/tree-ssa/widen-mult-const-7.c"
+      }
+    ],
+    "license": "GPL-3.0-or-later",
+    "repo": "gcc-mirror/gcc"
+  },
+  "llvm": {
+    "available": 1761,
+    "commit": "da1c2cb83f215302ac732a57a7590703ae3a7db9",
+    "directory": "llvm/test/Transforms/InstCombine",
+    "errors": [],
+    "extension": ".ll",
+    "files": [
+      {
+        "path": "2004-11-22-Missed-and-fold.ll",
+        "sha256": "762430a6576728ed410ee09c9e34580c08698a9288fd7ab12343080c29a41374",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2004-11-22-Missed-and-fold.ll"
+      },
+      {
+        "path": "2005-03-04-ShiftOverflow.ll",
+        "sha256": "63ad0265b535c666bafa7eae53b88f2a7a0707ceab842066331bc2f461851df0",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2005-03-04-ShiftOverflow.ll"
+      },
+      {
+        "path": "2006-04-28-ShiftShiftLongLong.ll",
+        "sha256": "7d5ff819b7308f5dd48b2381447622551adaf76116c4a745264447f0a850a535",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2006-04-28-ShiftShiftLongLong.ll"
+      },
+      {
+        "path": "2006-05-04-DemandedBitCrash.ll",
+        "sha256": "bb313172ef074d7a795c71a26dd4eb31fd45d362eda9f236972123af2ce3ba49",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2006-05-04-DemandedBitCrash.ll"
+      },
+      {
+        "path": "2006-10-19-SignedToUnsignedCastAndConst-2.ll",
+        "sha256": "518696447f00e8e92702197c039ffbcb0e6032eb63a98abbfd8ce041a41dd576",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2006-10-19-SignedToUnsignedCastAndConst-2.ll"
+      },
+      {
+        "path": "2006-10-20-mask.ll",
+        "sha256": "99a2538fe24f9e9dc689914013293ff381df6baaccd07a8091a8e0d97cf6220c",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2006-10-20-mask.ll"
+      },
+      {
+        "path": "2006-10-26-VectorReassoc.ll",
+        "sha256": "1a649b740f7bebbad3a678d41b1a9d4e0db7937e42a33de3770bfb3192216745",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2006-10-26-VectorReassoc.ll"
+      },
+      {
+        "path": "2007-03-25-DoubleShift.ll",
+        "sha256": "b4f00b821b6807f4c74b5982dcdb461e607732cab627656ab7ced6a19b6ae33e",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2007-03-25-DoubleShift.ll"
+      },
+      {
+        "path": "2007-03-26-BadShiftMask.ll",
+        "sha256": "99cf2064e5c264b61cbf472dde40da978c51538e42ea676730e1265a29f82948",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2007-03-26-BadShiftMask.ll"
+      },
+      {
+        "path": "2007-05-10-icmp-or.ll",
+        "sha256": "7b8d980170bff96efe6da5dd2259d9bf3347989544549bcb64f8b2c5af1a664a",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2007-05-10-icmp-or.ll"
+      },
+      {
+        "path": "2007-05-18-CastFoldBug.ll",
+        "sha256": "6fd49fa88a0f4c860aafe71730faf6b29c858f96649643fd0460f0b1ed46133b",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2007-05-18-CastFoldBug.ll"
+      },
+      {
+        "path": "2007-12-28-IcmpSub2.ll",
+        "sha256": "c7242b6407c2ca4d06ed0b1feb9c892e61f441b1a7a55864a106c7394debdf30",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2007-12-28-IcmpSub2.ll"
+      },
+      {
+        "path": "2008-01-06-BitCastAttributes.ll",
+        "sha256": "29aab9bf72f66b67b1f8b13aea662baa7c7c5df86303e34f9c1ff6845b86fdf6",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2008-01-06-BitCastAttributes.ll"
+      },
+      {
+        "path": "2008-01-13-AndCmpCmp.ll",
+        "sha256": "0a4ac2627c56e8c1696a3ba94e8808af464bcd05980a85d18bc97a65855a330c",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2008-01-13-AndCmpCmp.ll"
+      },
+      {
+        "path": "2008-02-13-MulURem.ll",
+        "sha256": "b82c36f036c79e93b60e787e835714c201550ec109a276f29e60e79521d37fdb",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2008-02-13-MulURem.ll"
+      },
+      {
+        "path": "2008-02-23-MulSub.ll",
+        "sha256": "7c57c43d49eaaa0f6da5620c43f2a25206e418f72d1b907111879b5f1dbcbaf1",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2008-02-23-MulSub.ll"
+      },
+      {
+        "path": "2008-04-28-VolatileStore.ll",
+        "sha256": "e26efebe6a0bc7b8d035a920a9b9e7bf594e058c917609e19e31ed8a7d917570",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2008-04-28-VolatileStore.ll"
+      },
+      {
+        "path": "2008-05-08-LiveStoreDelete.ll",
+        "sha256": "c56353a106e340d78c62fd1c74bd3dc28ea1cf71daa3e9dc2198f7bba2eccd33",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2008-05-08-LiveStoreDelete.ll"
+      },
+      {
+        "path": "2008-05-18-FoldIntToPtr.ll",
+        "sha256": "7f1a32fb3d04790a7076c314dcda153273b09b06e198f66f206cbb29056fa00b",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2008-05-18-FoldIntToPtr.ll"
+      },
+      {
+        "path": "2008-05-22-IDivVector.ll",
+        "sha256": "9d8ca83834b910b7950ad8a06aa25db97afe145cb8af76eb20c89eef3ab2161d",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2008-05-22-IDivVector.ll"
+      },
+      {
+        "path": "2008-05-23-CompareFold.ll",
+        "sha256": "6488ec41d8972beb18293a270b00c4136af9f1f350eb8bbbdc706077b2d2a0b8",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2008-05-23-CompareFold.ll"
+      },
+      {
+        "path": "2008-05-31-AddBool.ll",
+        "sha256": "f010009784fd826f37b5271eb9837b833f0cd1c69416efbdbc61c7951905fbf6",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2008-05-31-AddBool.ll"
+      },
+      {
+        "path": "2008-07-08-ShiftOneAndOne.ll",
+        "sha256": "e643fd99106de2e3d65335c16426ae6c4ee364b5cb9c455291eafa69706b1f8a",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2008-07-08-ShiftOneAndOne.ll"
+      },
+      {
+        "path": "2008-07-09-SubAndError.ll",
+        "sha256": "d7c31e5d71b15c8e406698447c4d2948158b3dc77e06762b3959ae1d7073587d",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2008-07-09-SubAndError.ll"
+      },
+      {
+        "path": "2008-07-11-RemAnd.ll",
+        "sha256": "c4dae0ef9e3dbdabb22d1a950ec9f4e2232789ae6e623e01c4cdee73b3bf55e2",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2008-07-11-RemAnd.ll"
+      },
+      {
+        "path": "2008-07-16-fsub.ll",
+        "sha256": "475b5c38c0207ae41686d0e5b3c03677e18a69f23f1359a10d1303ea92225fed",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2008-07-16-fsub.ll"
+      },
+      {
+        "path": "2009-01-16-PointerAddrSpace.ll",
+        "sha256": "4f3e88507d42c8ac71090d8c2b6e9967804182a72ab93f66fb6fde1891489bf4",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2009-01-16-PointerAddrSpace.ll"
+      },
+      {
+        "path": "2009-02-04-FPBitcast.ll",
+        "sha256": "dcfe0dd58f28a7b7196f3fdec0ee5e155737f405082b8ac5ea2b71ee7a7cceda",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2009-02-04-FPBitcast.ll"
+      },
+      {
+        "path": "2009-03-18-vector-ashr-crash.ll",
+        "sha256": "40e9679654c9ecab6d92bee57e329d2c909bf9195c113ccc9e3fcb190fe0ba61",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2009-03-18-vector-ashr-crash.ll"
+      },
+      {
+        "path": "2009-04-07-MulPromoteToI96.ll",
+        "sha256": "24de4f0d8a24484ac9b92408c6e89af7a498621e64ad1e7b40528604526578f5",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2009-04-07-MulPromoteToI96.ll"
+      },
+      {
+        "path": "2009-06-11-StoreAddrSpace.ll",
+        "sha256": "d44139ec60849d5f3bbc3e576ef57dd78ea12a00a7dc5e7723682f644ad4e06a",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2009-06-11-StoreAddrSpace.ll"
+      },
+      {
+        "path": "2009-07-02-MaskedIntVector.ll",
+        "sha256": "edea6e25f98eb9b98e6c6866f11ee069e12eb0fb5ce6ab886cf157ea3e00392e",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2009-07-02-MaskedIntVector.ll"
+      },
+      {
+        "path": "2010-11-01-lshr-mask.ll",
+        "sha256": "208b92552e2bdccc20e4bbb42571affc723cb3474dedc70e3660da6b293c979b",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2010-11-01-lshr-mask.ll"
+      },
+      {
+        "path": "2011-05-28-swapmulsub.ll",
+        "sha256": "7df18bf4b5382985214bafa05ef066a9e755a02a982fe1d34460a8996ab98486",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2011-05-28-swapmulsub.ll"
+      },
+      {
+        "path": "2012-07-30-addrsp-bitcast.ll",
+        "sha256": "1db9d5350dd0129d7b374334a0f9c3e236c901f6824f0518cee53c7f2e2fe86d",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2012-07-30-addrsp-bitcast.ll"
+      },
+      {
+        "path": "2012-10-25-vector-of-pointers.ll",
+        "sha256": "99976204f8c49d2bae72445758e26ee94dfb4a8563257c848885f67623e79e52",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2012-10-25-vector-of-pointers.ll"
+      },
+      {
+        "path": "2012-6-7-vselect-bitcast.ll",
+        "sha256": "2d07c62653c434dfd5ecd79ed9e93be2767f2a35539a54b51a89c518a52e5d83",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2012-6-7-vselect-bitcast.ll"
+      },
+      {
+        "path": "2025-08-06-shufflevector-bitcast-vector-of-pointers.ll",
+        "sha256": "53dff21e3f2af2d80523ec5817e57a5670e82145516c149cb0fff6e420e834d4",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/2025-08-06-shufflevector-bitcast-vector-of-pointers.ll"
+      },
+      {
+        "path": "add-mask-neg.ll",
+        "sha256": "2267c76ded35099bb0c42bda793a87a25e62e7d055982b6108cdf55bc6daf940",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/add-mask-neg.ll"
+      },
+      {
+        "path": "add-shl-mul-umax.ll",
+        "sha256": "c8a73693dc44ff96d7efb92d18737db3cd74ec5359b6c38d9da875b22649a107",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/add-shl-mul-umax.ll"
+      },
+      {
+        "path": "adjust-for-minmax.ll",
+        "sha256": "959cd0d53f8dc1518edb4945f4e9f8f8a51f0f2cc27c0ee017ae2bec78e110d0",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/adjust-for-minmax.ll"
+      },
+      {
+        "path": "align-addr.ll",
+        "sha256": "f47a4498b1f5e1501b6e591a949dd5982b343abdb9a5d1631a42c6813ee4ae9e",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/align-addr.ll"
+      },
+      {
+        "path": "and-add-shl.ll",
+        "sha256": "8dbc2cb33a385c71fffc78122dce3b874f06746c3dfd1590025c8514188b1b9c",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/and-add-shl.ll"
+      },
+      {
+        "path": "and-compare.ll",
+        "sha256": "8004cae904d6d1d3c6ee4441b18b349d70a32d581fe736538b0204f13484847d",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/and-compare.ll"
+      },
+      {
+        "path": "and-or-icmp-const-icmp.ll",
+        "sha256": "44c0c586ca854eea627168bddbff4c22d87c2539a2e31b7227170cc1d032fc68",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/and-or-icmp-const-icmp.ll"
+      },
+      {
+        "path": "and-or-icmp-min-max.ll",
+        "sha256": "be990228b0b148a040d55a7564fb23542be13c479864b3209b116feaf59e346e",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/and-or-icmp-min-max.ll"
+      },
+      {
+        "path": "and-or-not.ll",
+        "sha256": "88a84d126bb4fbadeb113138b3b059be56f45247a55f62133f07f10fea6e5290",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/and-or-not.ll"
+      },
+      {
+        "path": "and-xor-or.ll",
+        "sha256": "e6b5555274a8935086ffaa6ddec4ffece8308e69051dba1c4abe7842140b159e",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/and-xor-or.ll"
+      },
+      {
+        "path": "and.ll",
+        "sha256": "e84e66e8f3bf1dbf3d277e6cb31e8c240766760a5ea8e21e0a23f3bd25c1008c",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/and.ll"
+      },
+      {
+        "path": "apint-add.ll",
+        "sha256": "f63d5d913bb09a6bafe6ccea1635fd54bb7d7a267256a3722120de74b6166e0d",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/apint-add.ll"
+      },
+      {
+        "path": "apint-and-compare.ll",
+        "sha256": "80180918826ca01de95a347538be65e773a2ad4e2dc61b089b3709296040994a",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/apint-and-compare.ll"
+      },
+      {
+        "path": "apint-and-or-and.ll",
+        "sha256": "ff3665642aee238168e6cb6cd6d9c3ba256a18893b56edad704bd8e4f133cad1",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/apint-and-or-and.ll"
+      },
+      {
+        "path": "apint-and-xor-merge.ll",
+        "sha256": "09dd0be61a3dc9c2d7356877f857814bc122f561cc30793e2951c9b90307364f",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/apint-and-xor-merge.ll"
+      },
+      {
+        "path": "apint-cast-and-cast.ll",
+        "sha256": "455adfc9152989b750c058977a6847ae9959e51b8d3f04dc9f62f23f3ed28693",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/apint-cast-and-cast.ll"
+      },
+      {
+        "path": "apint-mul1.ll",
+        "sha256": "a64cd436f5e951df302e7c4f6df06530a725e9d2b0ce274bd1e1637299c529fd",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/apint-mul1.ll"
+      },
+      {
+        "path": "apint-or.ll",
+        "sha256": "cb4120018cf0b38d260006e10e01182f9c6e778cf32b17651ad79921c652efec",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/apint-or.ll"
+      },
+      {
+        "path": "apint-shift-simplify.ll",
+        "sha256": "2cb8365707dbca204b6775b00d7116f88a373675cce34abbe37a8eb26af477fe",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/apint-shift-simplify.ll"
+      },
+      {
+        "path": "apint-shift.ll",
+        "sha256": "a08a1c8344560119788f9c6c2fd42a45ee0149ffd3c31d0b1fd54b88e5f5a6fe",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/apint-shift.ll"
+      },
+      {
+        "path": "apint-sub.ll",
+        "sha256": "c0fb14395c0aa70d210e1009fcb9b1b99076b52adf381cb1b849fb93acfdaf09",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/apint-sub.ll"
+      },
+      {
+        "path": "apint-xor2.ll",
+        "sha256": "8e03573ace0471c654298cbe4f9f1c885579bb8617002e5ebe80faf9a557d7cf",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/apint-xor2.ll"
+      },
+      {
+        "path": "ashr-demand.ll",
+        "sha256": "001fbfdf5697160bf6696c648678692aa3725ececfcf5c64204ed72a6cf1d4cf",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/ashr-demand.ll"
+      },
+      {
+        "path": "ashr-or-mul-abs.ll",
+        "sha256": "6dbd726849ff12ad0d9690a3b000ce00c1df7252ae63524a136e2b04a160541f",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/ashr-or-mul-abs.ll"
+      },
+      {
+        "path": "assume-separate_storage.ll",
+        "sha256": "1a8098a8842fcd508b4bc21253ebc6e8137adfad27bf4830f6bb47229948d788",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/assume-separate_storage.ll"
+      },
+      {
+        "path": "assume-test-knownbits-neg.ll",
+        "sha256": "7b8b10f3961c142ad52f258f65613e248d18545ecb757b4347eb24d190a6ffe1",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/assume-test-knownbits-neg.ll"
+      },
+      {
+        "path": "binop-phi-operands.ll",
+        "sha256": "ec3be3b7866d6a59ae5e34324e0c983c0b39524ce25decb474581f525a1f5eb3",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/binop-phi-operands.ll"
+      },
+      {
+        "path": "bit_floor.ll",
+        "sha256": "41bcf90c143baf1cf9070993058a6659f2435d322b5c13319c31c42196c9a14a",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/bit_floor.ll"
+      },
+      {
+        "path": "bitcast-bfloat-half-mixing.ll",
+        "sha256": "e2bc7e6fc62a6c63a75cc3ab1449a1beba3b0ae2c59e85602f46cd34fbccc7e4",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/bitcast-bfloat-half-mixing.ll"
+      },
+      {
+        "path": "bitcast-bigendian.ll",
+        "sha256": "db17704c3385b98bfc693c62cd5aca3136e419cec5de983b2f9f079a9fa91f4e",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/bitcast-bigendian.ll"
+      },
+      {
+        "path": "bitcast-phi-uselistorder.ll",
+        "sha256": "1d9f0eec7f46c5ba8030d265d85f6e0a2232d62249aff335b47c196cf0509534",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/bitcast-phi-uselistorder.ll"
+      },
+      {
+        "path": "bitcast-select-const-vector.ll",
+        "sha256": "213d3d56a509ecd478f83545e33ed285e2e6f1eee285c6e7fdbcc7737c7fff3e",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/bitcast-select-const-vector.ll"
+      },
+      {
+        "path": "bitcast-store.ll",
+        "sha256": "4222d4e3ec1f7ba2e13c362a7ab94a0e3886edf15c2d3215af967f1e812851f1",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/bitcast-store.ll"
+      },
+      {
+        "path": "bitcast-vec-canon.ll",
+        "sha256": "568a12940408efa94b556528f931c9967f128792e530daa675cd3c5b067cde99",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/bitcast-vec-canon.ll"
+      },
+      {
+        "path": "canonicalize-clamp-like-pattern-between-negative-and-positive-thresholds.ll",
+        "sha256": "7f19d7e568e6e7a3ab94db5ab0179d35a71d7b69723784cf739cbbceb05495c7",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/canonicalize-clamp-like-pattern-between-negative-and-positive-thresholds.ll"
+      },
+      {
+        "path": "canonicalize-clamp-like-pattern-between-zero-and-positive-threshold.ll",
+        "sha256": "6a4fe42ea505f0a70b661cb0e1b3d6082513a361a0f0640d667efde4f54b9f22",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/canonicalize-clamp-like-pattern-between-zero-and-positive-threshold.ll"
+      },
+      {
+        "path": "canonicalize-constant-low-bit-mask-and-icmp-ne-to-icmp-ugt.ll",
+        "sha256": "74901eac3b9b34e3ff4f758b74e8fac734c6fae0307f3502f98e6e9e5292b167",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/canonicalize-constant-low-bit-mask-and-icmp-ne-to-icmp-ugt.ll"
+      },
+      {
+        "path": "canonicalize-constant-low-bit-mask-and-icmp-sle-to-icmp-sle.ll",
+        "sha256": "8e1788fcd4fbbf7f3aed9bd22596db947e8feb8b1b8494cdc0a3d0dfd88b76e1",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/canonicalize-constant-low-bit-mask-and-icmp-sle-to-icmp-sle.ll"
+      },
+      {
+        "path": "canonicalize-constant-low-bit-mask-and-icmp-ugt-to-icmp-ugt.ll",
+        "sha256": "5521b410c34233b3c2d3fb736c05932cf0e5ff7f1af2156344ac001bb735055e",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/canonicalize-constant-low-bit-mask-and-icmp-ugt-to-icmp-ugt.ll"
+      },
+      {
+        "path": "canonicalize-constant-low-bit-mask-and-icmp-ule-to-icmp-ule.ll",
+        "sha256": "cb8cbffc1675e2e96873fde1c2338f258ad922d520d7491464c1234294f833e1",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/canonicalize-constant-low-bit-mask-and-icmp-ule-to-icmp-ule.ll"
+      },
+      {
+        "path": "canonicalize-constant-low-bit-mask-and-icmp-ult-to-icmp-ugt.ll",
+        "sha256": "2978bc47b7d539bf5aedf993569ae9c15dc6c9e42fa06b4da3c9dea103b44c1d",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/canonicalize-constant-low-bit-mask-and-icmp-ult-to-icmp-ugt.ll"
+      },
+      {
+        "path": "canonicalize-gep-mul.ll",
+        "sha256": "dfe766583eab3f897381e14feb44fb0c5f977711081aac255bf4fec9c167e82d",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/canonicalize-gep-mul.ll"
+      },
+      {
+        "path": "canonicalize-low-bit-mask-and-icmp-eq-to-icmp-ule.ll",
+        "sha256": "1cdf326d390d610a81c0a1992be6e96bc5af60b6c5fd9a6f97a6f1e448004ffe",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/canonicalize-low-bit-mask-and-icmp-eq-to-icmp-ule.ll"
+      },
+      {
+        "path": "canonicalize-low-bit-mask-and-icmp-ne-to-icmp-ugt.ll",
+        "sha256": "59fba18ae7d9f59ff47d572ddffec2e5e684f051a606216cbc96749507a4cf85",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/canonicalize-low-bit-mask-and-icmp-ne-to-icmp-ugt.ll"
+      },
+      {
+        "path": "canonicalize-low-bit-mask-v2-and-icmp-eq-to-icmp-ule.ll",
+        "sha256": "9ec304c6ec5aa020b46aed821de6a001d0d8a4508ba4094f77b6cd4391668c4d",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/canonicalize-low-bit-mask-v2-and-icmp-eq-to-icmp-ule.ll"
+      },
+      {
+        "path": "canonicalize-low-bit-mask-v2-and-icmp-ne-to-icmp-ugt.ll",
+        "sha256": "10d06cafb0fd35f338d6afb41975a37ffd70a623b1ade44ed8e1f9eb1a776ba7",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/canonicalize-low-bit-mask-v2-and-icmp-ne-to-icmp-ugt.ll"
+      },
+      {
+        "path": "canonicalize-low-bit-mask-v3-and-icmp-eq-to-icmp-ule.ll",
+        "sha256": "4b1fb34b054045f53a99bb7a864874c80e5c49abfd22025fdbd8ba2755c26d19",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/canonicalize-low-bit-mask-v3-and-icmp-eq-to-icmp-ule.ll"
+      },
+      {
+        "path": "canonicalize-low-bit-mask-v3-and-icmp-ne-to-icmp-ugt.ll",
+        "sha256": "c7454c269e2e1d961d6e732f02f7448511ddc0cdd1cfca09bd5c5c80c888670c",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/canonicalize-low-bit-mask-v3-and-icmp-ne-to-icmp-ugt.ll"
+      },
+      {
+        "path": "canonicalize-low-bit-mask-v4-and-icmp-ne-to-icmp-ugt.ll",
+        "sha256": "13c81f0c8a5e091f9d4be296f60a11637806f2950e0767b4ae1b5bdec2f3c9ef",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/canonicalize-low-bit-mask-v4-and-icmp-ne-to-icmp-ugt.ll"
+      },
+      {
+        "path": "canonicalize-or-with-overflow-icmp.ll",
+        "sha256": "3167d77ab14c2d771aebe1e0798a21a593fff8a9b776ca2fb0a6576364d05399",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/canonicalize-or-with-overflow-icmp.ll"
+      },
+      {
+        "path": "canonicalize-selects-icmp-condition-bittest.ll",
+        "sha256": "2280e692747d6114d75dc33378fa54ab451f36089c725bbe95bbbfe3b486775e",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/canonicalize-selects-icmp-condition-bittest.ll"
+      },
+      {
+        "path": "ceil-shift.ll",
+        "sha256": "a63f29bdb4664a2317fe94b079dbb22a407783012fc9be9c7ffee6e063e8c614",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/ceil-shift.ll"
+      },
+      {
+        "path": "compute-sign-bits-bitcast.ll",
+        "sha256": "6d6dd9bec5029262d4f7c761da5f30de61e6dba7a0255c3b95c2e6f3d08ede14",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/compute-sign-bits-bitcast.ll"
+      },
+      {
+        "path": "constant-fold-gep.ll",
+        "sha256": "afba2a1ae62e4bbbd1f2d5fbcefcb5f5e097eb8341ab7f5ab5291e1d08db40a2",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/constant-fold-gep.ll"
+      },
+      {
+        "path": "constant-fold-math.ll",
+        "sha256": "8b04d57c4399e4fa8dc010b1e1bf586ffce8a2971f24e42a4b0229f72e18ef25",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/constant-fold-math.ll"
+      },
+      {
+        "path": "constant-fold-nextafter.ll",
+        "sha256": "9d38453dc2a7d088237ea8f557ecc87ff664cf77694fed2509a279345edf9876",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/constant-fold-nextafter.ll"
+      },
+      {
+        "path": "constant-fold-shifts.ll",
+        "sha256": "4a7e05f3aa1ef36dbb87302ef3016c179efe8d72e9fd0b25a23a4867c44bdcfe",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/constant-fold-shifts.ll"
+      },
+      {
+        "path": "constant-vector-insert.ll",
+        "sha256": "7d1f0d673a6a34aba15e49910e358db584feedd14378a45be32fafd181584068",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/constant-vector-insert.ll"
+      },
+      {
+        "path": "ctpop-bswap-bitreverse.ll",
+        "sha256": "1acac0d87d86904edc8ab1ce9344d3f0d89220f94aa456426f98fbf366f61ff7",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/ctpop-bswap-bitreverse.ll"
+      },
+      {
+        "path": "dbg-scalable-store-fixed-frag.ll",
+        "sha256": "3ba028e3cc87ea032b6955c3c358c75fc605cc1cc34ed4a5b4ac9de3536e2670",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/dbg-scalable-store-fixed-frag.ll"
+      },
+      {
+        "path": "debuginfo_add.ll",
+        "sha256": "cca36f602e941c575c8190901db62108e019c3c5f3295f732640cc06ea587632",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/debuginfo_add.ll"
+      },
+      {
+        "path": "denormal-reassociation-folding.ll",
+        "sha256": "443449da0b2c8a452ccf129c9973c59308b71338bc2dfa142c025645b97a84ac",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/denormal-reassociation-folding.ll"
+      },
+      {
+        "path": "div-shift-crash.ll",
+        "sha256": "cac252ad0a298fbf2a349e45cbd78d8ba37e443844e6aa7c3f383ac41a0d2679",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/div-shift-crash.ll"
+      },
+      {
+        "path": "fadd-fsub-factor.ll",
+        "sha256": "a5d17cc462b3cef2f6a8c92083d9c006ef3e40ba7bee9cd7bd2ef6224d63c067",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/fadd-fsub-factor.ll"
+      },
+      {
+        "path": "fmul-exp.ll",
+        "sha256": "8a2b6dd5e079a556804e5b6939dbf5406e4ffdd0e5f0bb9025707d98f73ecee1",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/fmul-exp.ll"
+      },
+      {
+        "path": "fmul-exp2.ll",
+        "sha256": "5c047f5e018fb1dd8b8f10a1de03b92b53c522e3652fd62c440a365d88a72c89",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/fmul-exp2.ll"
+      },
+      {
+        "path": "fmul-tan-cos.ll",
+        "sha256": "015a551c458465ca86cf5408c40e76340c1d41aabdc7c57c692096854670ef40",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/fmul-tan-cos.ll"
+      },
+      {
+        "path": "fold-fadd-with-zero-gh154238.ll",
+        "sha256": "ed6d7f2e9ef605494aaf17cdc6a1481149dc7df8e55ca4f0c8fe485c393b2ca5",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/fold-fadd-with-zero-gh154238.ll"
+      },
+      {
+        "path": "fold-log2-ceil-idiom.ll",
+        "sha256": "f96805eadbdad16ab9b1d3bfc9a3991c4393a31b2768e914a624fa4c7cc6a8de",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/fold-log2-ceil-idiom.ll"
+      },
+      {
+        "path": "fold-minmax-i1.ll",
+        "sha256": "5011074ce02581b268f28bac4849d2aa2433f40595faf2359133b9d23107cf50",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/fold-minmax-i1.ll"
+      },
+      {
+        "path": "fold-op-into-select-fmf.ll",
+        "sha256": "8b7611fba3bde107982f30369efc944bf5012c9153c9779c78ca5184caaca179",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/fold-op-into-select-fmf.ll"
+      },
+      {
+        "path": "fold-select-fmul-if-zero.ll",
+        "sha256": "35c5f0c60b16e1f550aeb4b41d4991b842b6b9e38fbd74e9fe75fa5bc0214c77",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/fold-select-fmul-if-zero.ll"
+      },
+      {
+        "path": "fold-selective-shift.ll",
+        "sha256": "914be00e089627a6208e19f0bdedfa31132205ef9dc4cc2a6241bedce505dfaa",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/fold-selective-shift.ll"
+      },
+      {
+        "path": "fold-shuffle-ext.ll",
+        "sha256": "61150e4f4fd05cea4afba25d696f851ecaea34447a34b81ecd11b35016017eb4",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/fold-shuffle-ext.ll"
+      },
+      {
+        "path": "fold-signbit-test-power2.ll",
+        "sha256": "0daf55f2419fc9d0b4bade7d9ecf3ebbabd377a779046f3a02f7759ce6cfc809",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/fold-signbit-test-power2.ll"
+      },
+      {
+        "path": "fold-sqrt-sqrtf.ll",
+        "sha256": "98395a9d8031a5518eb6005d899ead9aecc29916f167656a7b7a1cbf5e7235ab",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/fold-sqrt-sqrtf.ll"
+      },
+      {
+        "path": "fold-vector-zero.ll",
+        "sha256": "af4c96cd542f22b131f64e906d2f169c18d5ba70668b8a57f33beb0b7a1ca013",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/fold-vector-zero.ll"
+      },
+      {
+        "path": "force-opaque-ptr.ll",
+        "sha256": "c9868604dcf272d16de9a3758a2f643924b9be984079484371325066235d69c0",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/force-opaque-ptr.ll"
+      },
+      {
+        "path": "fortify-folding.ll",
+        "sha256": "445550fe304d9ca4d30eaeabf15129b864ff5dd5b681e3c9d1128738dd239383",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/fortify-folding.ll"
+      },
+      {
+        "path": "fp-floor-ceil.ll",
+        "sha256": "771bd1c48156f39a25b5ee916301e25026033c4fc008c8a7478257567e71c5a1",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/fp-floor-ceil.ll"
+      },
+      {
+        "path": "fp-ret-bitcast.ll",
+        "sha256": "f87a5ff296e4e43b9566d5105da87a34b1d9a431980c439e738d5d08ed7fbc94",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/fp-ret-bitcast.ll"
+      },
+      {
+        "path": "freeze-landingpad.ll",
+        "sha256": "03508afd27363bb0956c4c2b20fc8a4b8ad1d7773b227c6a79f5b427b0ac899d",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/freeze-landingpad.ll"
+      },
+      {
+        "path": "fsqrtdiv-transform.ll",
+        "sha256": "de83841ef769c7b494abf3ce2c35d68fd7faea6493ed704de046ca652d02742c",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/fsqrtdiv-transform.ll"
+      },
+      {
+        "path": "gep-canonicalize-index-constfold.ll",
+        "sha256": "9617f7bdbc6f35d2942610e85d0dd10dd2f2dbd3e124a2de06b77692045ebe8c",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/gep-canonicalize-index-constfold.ll"
+      },
+      {
+        "path": "gep-fold-chained-const-select.ll",
+        "sha256": "811dbad372724c680f35a3bf179eb3da1449ca13ba6507d685ae010e219213b3",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/gep-fold-chained-const-select.ll"
+      },
+      {
+        "path": "gep-object-size-less-than-or-equal-typesize.ll",
+        "sha256": "6b616b4407d737b73671a6f375fdaf59863ae672a64897961ba3c0ed86ea2893",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/gep-object-size-less-than-or-equal-typesize.ll"
+      },
+      {
+        "path": "gep-vector-indices.ll",
+        "sha256": "e0ce411a69b36ad89e96451531500ca9354fb554eb36873ee9ac32456c08e1b1",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/gep-vector-indices.ll"
+      },
+      {
+        "path": "get-lowbitmask-upto-and-including-bit.ll",
+        "sha256": "e6789b7246cea34b0d548b3f38eb8a06d02cc2bcb953434b6e0e4bdac4a11d12",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/get-lowbitmask-upto-and-including-bit.ll"
+      },
+      {
+        "path": "get_active_lane_mask.ll",
+        "sha256": "226f5d014c5b4ce52d62378555a57ed11eddd8e86246dd4f0e944b3746f17591",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/get_active_lane_mask.ll"
+      },
+      {
+        "path": "getelementptr-folding.ll",
+        "sha256": "9d255452f89ea104dc1f4dbad4e7df6d64229dab4afb543bb99fb15902dbe807",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/getelementptr-folding.ll"
+      },
+      {
+        "path": "high-bit-signmask-with-trunc.ll",
+        "sha256": "1147792c28d98744b1925fd4e54b0cb081df6e1c3b1886d2f53dad83da457cc1",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/high-bit-signmask-with-trunc.ll"
+      },
+      {
+        "path": "hoist-xor-by-constant-from-xor-by-value.ll",
+        "sha256": "d402315f3340ebf60ef8195ff180b2c7af6874b4162bcf8fd3266bd4c11b4c45",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/hoist-xor-by-constant-from-xor-by-value.ll"
+      },
+      {
+        "path": "icmp-and-lowbit-mask.ll",
+        "sha256": "24df5ba9ede30ba8d37780218872fabda2c5096a85b12e79ac24f5e72212f6ca",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/icmp-and-lowbit-mask.ll"
+      },
+      {
+        "path": "icmp-bitcast-glob.ll",
+        "sha256": "17adc35241177748b36398cbed5a53c6280bf11ed31ba3ff862740d745384e7c",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/icmp-bitcast-glob.ll"
+      },
+      {
+        "path": "icmp-equality-xor.ll",
+        "sha256": "37de23b26c3c6d9ee1a7a861aa957a7964a845502b3628e8715a046278094c05",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/icmp-equality-xor.ll"
+      },
+      {
+        "path": "icmp-floor-align.ll",
+        "sha256": "4085f867488490466f3789fc4b72abc2947bd41292b7b009ceb84c9dfd88409f",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/icmp-floor-align.ll"
+      },
+      {
+        "path": "icmp-fold-into-phi.ll",
+        "sha256": "63f83231f9352b53e85f504b1d1552a6459c71cc31bdd9d175ff8fd44a46a42d",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/icmp-fold-into-phi.ll"
+      },
+      {
+        "path": "icmp-lowbit.ll",
+        "sha256": "3ca15dacca69d8d189eb8a406c7e08f71815ee4f286cb407c2cf18c39b533561",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/icmp-lowbit.ll"
+      },
+      {
+        "path": "icmp-mul-and.ll",
+        "sha256": "4ae457287e5f4f04e94f752f331e88b48ae6c23233e56aedfb0163e053720dfc",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/icmp-mul-and.ll"
+      },
+      {
+        "path": "icmp-of-and-x.ll",
+        "sha256": "0ef8bb2001b775fece58df84b1664777bec1d434b20260d9c20e2359699b3a91",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/icmp-of-and-x.ll"
+      },
+      {
+        "path": "icmp-of-or-x.ll",
+        "sha256": "344bed5de76dd7b877cc08e0f2868fb6dd9722c300bdc95f9f001a62112df1de",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/icmp-of-or-x.ll"
+      },
+      {
+        "path": "icmp-or-of-select-with-zero.ll",
+        "sha256": "16318b77630442b7984c0e436b3befc4a654ba6212c651401523a8ac9038e957",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/icmp-or-of-select-with-zero.ll"
+      },
+      {
+        "path": "icmp-power2-and-icmp-shifted-mask.ll",
+        "sha256": "437a4183d927e7f34840eac802b865fa5a74ce2820dc9cb3ce7284e3adeffed1",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/icmp-power2-and-icmp-shifted-mask.ll"
+      },
+      {
+        "path": "icmp-sub.ll",
+        "sha256": "8704e76129c4b8df69938219f83db36d2b4e29e4e89933b6cdcc9c9798078655",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/icmp-sub.ll"
+      },
+      {
+        "path": "icmp-subadd.ll",
+        "sha256": "426c4a67440e55c2186618d63040aa4671c822653745ca5ff23ac7ccaf072598",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/icmp-subadd.ll"
+      },
+      {
+        "path": "icmp-ugt-of-shl-1-by-bits-and-val-to-icmp-eq-of-lshr-val-by-bits-and-0.ll",
+        "sha256": "c20f049b1ef6775533c27df684d931f5c03bb137b71fd9f2a2fa063c4d82911f",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/icmp-ugt-of-shl-1-by-bits-and-val-to-icmp-eq-of-lshr-val-by-bits-and-0.ll"
+      },
+      {
+        "path": "icmp-ult-of-not-of-shl-allones-by-bits-and-val-to-icmp-ne-of-lshr-val-by-bits-and-0.ll",
+        "sha256": "3de1eed05588a3c1bb815e7f39e9f2127762b4aa5624b8dcae362089c3ef538e",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/icmp-ult-of-not-of-shl-allones-by-bits-and-val-to-icmp-ne-of-lshr-val-by-bits-and-0.ll"
+      },
+      {
+        "path": "icmp-usub-sat.ll",
+        "sha256": "e236c9ad10ecf8742d0bf6a13577141825746d5db1db6fe9e915fd726216411f",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/icmp-usub-sat.ll"
+      },
+      {
+        "path": "icmp_or_umul_overflow.ll",
+        "sha256": "b97286441f674635d49422e10c7da3f119967cec1cb461f995781b7cd1f5fc2d",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/icmp_or_umul_overflow.ll"
+      },
+      {
+        "path": "icmp_sdiv_with_and_without_range.ll",
+        "sha256": "6a3e3d571f88dfb6ee15c6b8297824f797228531628e23ac691084873719a544",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/icmp_sdiv_with_and_without_range.ll"
+      },
+      {
+        "path": "insert-element-shuffle-vector-debugloc.ll",
+        "sha256": "2212b4d6231fb31dca33cd12602d7e522ad2aa018d97fdc58ad0f5b2bb0ae5d7",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/insert-element-shuffle-vector-debugloc.ll"
+      },
+      {
+        "path": "insertelement-bitcast.ll",
+        "sha256": "e5694be483e361dfee4d4cfe2d35aa07ddd1f9bba224890f68b0298315dbc01c",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/insertelement-bitcast.ll"
+      },
+      {
+        "path": "inttoptr-add-phi.ll",
+        "sha256": "129c1ad98d24646c0554ec12aa5cab0a1881cad9d8a3af69a1879a701a3989bc",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/inttoptr-add-phi.ll"
+      },
+      {
+        "path": "invert-variable-mask-in-masked-merge-vector.ll",
+        "sha256": "264bcb20748509fe0bed5e5ce498c71c97dbf996afcf4750a8423c3f1f0b0536",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/invert-variable-mask-in-masked-merge-vector.ll"
+      },
+      {
+        "path": "issue64967-reassoc-fmul.ll",
+        "sha256": "10622cd4de0c11a229ee8a6155bfdc21eb8a31f74c750e08ba430950e553eaa7",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/issue64967-reassoc-fmul.ll"
+      },
+      {
+        "path": "kcfi-operand-bundles.ll",
+        "sha256": "8aae23f6dc0092a6007e534a6d84ad53668dcc9f005db944fe114fdd60c0731b",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/kcfi-operand-bundles.ll"
+      },
+      {
+        "path": "known-bits-bitcast-from-fp.ll",
+        "sha256": "1a2b4b87691fc7959708e1a38dfc76e79e3d2796811364aaf922ef3600b72933",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/known-bits-bitcast-from-fp.ll"
+      },
+      {
+        "path": "known-bits-lerp-pattern.ll",
+        "sha256": "03abe15304157b12ed9208033ed789b588c78ff088d6eca09b358a4275ab1872",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/known-bits-lerp-pattern.ll"
+      },
+      {
+        "path": "known-signbit-shift.ll",
+        "sha256": "cf58d45911395f969b4ce0dbd9582844f52e56a38b381ad93d3722c0486d0a89",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/known-signbit-shift.ll"
+      },
+      {
+        "path": "load-addrspacecast-select.ll",
+        "sha256": "12c815df08fb489fe0d586ec2fed87651d2ececa1341fade5a8b57deb7caff62",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/load-addrspacecast-select.ll"
+      },
+      {
+        "path": "load-bitcast-vec.ll",
+        "sha256": "4534e0debf6a76c1582b83097d2f83354bd76dbfae7f99b62dee0cf138d1fc76",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/load-bitcast-vec.ll"
+      },
+      {
+        "path": "load-bitcast32.ll",
+        "sha256": "678e4989cba0fcdc890b66d38bb7ced79e34de0cca4b6d2d97955100075daaa5",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/load-bitcast32.ll"
+      },
+      {
+        "path": "load-bitcast64.ll",
+        "sha256": "95cf251bfdb41dff0aaabfe44416a93c01cc63318f2e43c30aff86ecc756f537",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/load-bitcast64.ll"
+      },
+      {
+        "path": "load-store-masked-constant-array.ll",
+        "sha256": "c67e22c9ac3a7ffce961540711076cfc5e1ff3b500c4d8c6157954ef3d17e9a1",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/load-store-masked-constant-array.ll"
+      },
+      {
+        "path": "loadstore-metadata.ll",
+        "sha256": "c2e8486ef8e0aabce49b2d796f46b819048c84b4f0a7f28c52b5eb3473adc5c6",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/loadstore-metadata.ll"
+      },
+      {
+        "path": "low-bit-splat.ll",
+        "sha256": "b7d268a62a87c1ad3eff6efa216c05828501c435511e48c3763fc37e850b1782",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/low-bit-splat.ll"
+      },
+      {
+        "path": "masked-merge-add.ll",
+        "sha256": "02c5c4582f8f6f3c1e03c672710214485388ed82e19fab7a9e5b8ac92c21ba27",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/masked-merge-add.ll"
+      },
+      {
+        "path": "matrix-multiplication-negation.ll",
+        "sha256": "bd47aa87d0ac9cb09c8f0146fb00b0e26c29511777d45f0eeca2850fcf94de5c",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/matrix-multiplication-negation.ll"
+      },
+      {
+        "path": "max_known_bits.ll",
+        "sha256": "382b215bf03d34f5b33e355fa6a4585d7ef88668a9bd9be951f17a496bc2a453",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/max_known_bits.ll"
+      },
+      {
+        "path": "memcmp-constant-fold.ll",
+        "sha256": "776256311d7989f643cd0a4b0402acc761378fb150fa9ef4dbead762a4f1b22c",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/memcmp-constant-fold.ll"
+      },
+      {
+        "path": "modular-format.ll",
+        "sha256": "8935edaa83e322a5f684366b4cfcf3d8576090a8669f0501bed90cebe5dad7ac",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/modular-format.ll"
+      },
+      {
+        "path": "mul-min-max.ll",
+        "sha256": "22bc22cbc55afcec23244e2014dcab5666c6190913371f71ac68d5cdb7b61eee",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/mul-min-max.ll"
+      },
+      {
+        "path": "mul-pow2.ll",
+        "sha256": "9a119fe753725c4e206e928c6c1b09ec26ed6ee25e3b71fbf903885b66929510",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/mul-pow2.ll"
+      },
+      {
+        "path": "mul.ll",
+        "sha256": "43d153b01887a7e6ab3441ccfb9f120f81d8558ba691f9e884ff03688b71995f",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/mul.ll"
+      },
+      {
+        "path": "mul_fold.ll",
+        "sha256": "25ca512a9c03312428130e43e1a1edb152c939e96420a9791b531fb2933ad8f0",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/mul_fold.ll"
+      },
+      {
+        "path": "mul_full_32.ll",
+        "sha256": "5ca2ad158c4e588bc15ee6c7f03c49376f2bdf6eb202843245dc45a004e3e9fb",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/mul_full_32.ll"
+      },
+      {
+        "path": "mul_full_64.ll",
+        "sha256": "fd68ca4bf734afb7f91e169f68b20ada55779d8795d1db34ff90217317aebb54",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/mul_full_64.ll"
+      },
+      {
+        "path": "mulh.ll",
+        "sha256": "c0031946450bb9aa17f56b4352b19bd130be37b6b38eea8c6a6b1e1501c439a1",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/mulh.ll"
+      },
+      {
+        "path": "multi-use-load-casts.ll",
+        "sha256": "6c9f3dcfd34a37f96eef36f3070d8301087806f5166acf94a76a7181d378ba90",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/multi-use-load-casts.ll"
+      },
+      {
+        "path": "musttail-constant-fold.ll",
+        "sha256": "21909ce96b9c2972cf0ea46da5ab613050cc534251b8d1d5d372c0d8c697db88",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/musttail-constant-fold.ll"
+      },
+      {
+        "path": "objsize-address-space.ll",
+        "sha256": "fe931afa19211ded27ab509ad7acf703fc1d1a87b63421439ee3918712b94a99",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/objsize-address-space.ll"
+      },
+      {
+        "path": "omit-urem-of-power-of-two-or-zero-when-comparing-with-zero.ll",
+        "sha256": "2d5cbce2283ad3004cfe85f63efd3cf19b3ff36d8cd5ae6ab759bb2bdbf3bbb2",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/omit-urem-of-power-of-two-or-zero-when-comparing-with-zero.ll"
+      },
+      {
+        "path": "or-concat.ll",
+        "sha256": "05566665974c03d8be703b1a6376fa5bd1fd330342d036be518fd1a30826da4f",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/or-concat.ll"
+      },
+      {
+        "path": "or-or-combine.ll",
+        "sha256": "5c90db32300c8b98dcd95229f2d19484405c5ba82e1cadeeb35c350c7c17f84f",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/or-or-combine.ll"
+      },
+      {
+        "path": "or-packed-int-vecs.ll",
+        "sha256": "566092b22e111e0b8e0ccfa68d33e622a29d7281f9b90039392d3c7b5b52f442",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/or-packed-int-vecs.ll"
+      },
+      {
+        "path": "or-shifted-masks.ll",
+        "sha256": "cfd9beecd3b726e989e0e9e2b50dcc87bd9fe39edf8dffe4479c5f7b06602090",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/or-shifted-masks.ll"
+      },
+      {
+        "path": "or-xor.ll",
+        "sha256": "8293e025cd877a2cbf81c0cbe144692f78529e42d2d9598bfb5ed044e8f63ae4",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/or-xor.ll"
+      },
+      {
+        "path": "or.ll",
+        "sha256": "02267360f0bbbc7fbd8da72d0dc2af34313edbf6ea5f6a126ee5e4a667182c7c",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/or.ll"
+      },
+      {
+        "path": "partally-redundant-left-shift-input-masking-after-truncation-variant-c.ll",
+        "sha256": "5c66ae0c3b6327e5220a9b4614d02292abdce25331b2490e9ebdf663174f9ef4",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/partally-redundant-left-shift-input-masking-after-truncation-variant-c.ll"
+      },
+      {
+        "path": "partally-redundant-left-shift-input-masking-after-truncation-variant-e.ll",
+        "sha256": "fadc8cb8acd2f5cd1f2d3a6d4b5b0b87ba32e52b670473fe992d3882b02429eb",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/partally-redundant-left-shift-input-masking-after-truncation-variant-e.ll"
+      },
+      {
+        "path": "partally-redundant-left-shift-input-masking-variant-a.ll",
+        "sha256": "73829292d5c43b54d26348b5395ceadcc20876635354c097b12dbfec8133b0e1",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/partally-redundant-left-shift-input-masking-variant-a.ll"
+      },
+      {
+        "path": "phi-int2ptr-fold.ll",
+        "sha256": "8d5ac9478851a7d29fceccf5584769c165c5849bcb9e561d80596ff2dbce337e",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/phi-int2ptr-fold.ll"
+      },
+      {
+        "path": "phi-with-multiple-unsimplifiable-values.ll",
+        "sha256": "8243e299b09810db2091609680afd446c0b4495a02a75159dd73930dbae2c8e3",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/phi-with-multiple-unsimplifiable-values.ll"
+      },
+      {
+        "path": "pr33689_same_bitwidth.ll",
+        "sha256": "c19d4249a90f7a4de23d2d77e9f98a2bd6940916fb01d6935c70e301e910c9ee",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/pr33689_same_bitwidth.ll"
+      },
+      {
+        "path": "pr43376-getFlippedStrictnessPredicateAndConstant-assert.ll",
+        "sha256": "c15b4448838bcc11d5caf3fe0c5ed5aad6f27a1b2eacd2ee68f79a2adb04c451",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/pr43376-getFlippedStrictnessPredicateAndConstant-assert.ll"
+      },
+      {
+        "path": "ptrtoaddr.ll",
+        "sha256": "a5c459fed3e140f9f62cdbe0fee23d6bd47afe0a7da6a195f0ab0bbb5459fc86",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/ptrtoaddr.ll"
+      },
+      {
+        "path": "reassociate-nuw.ll",
+        "sha256": "9299fa33afadd495cc4e940d9580f6053514502309162e9028b53a817aac318e",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/reassociate-nuw.ll"
+      },
+      {
+        "path": "reduction-add-sext-zext-i1.ll",
+        "sha256": "1bdc0ffb1d909b21b955be9f78f154591ae2e52701004879b3e8e23bf88270f9",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/reduction-add-sext-zext-i1.ll"
+      },
+      {
+        "path": "reduction-and-sext-zext-i1.ll",
+        "sha256": "4501c17aa0b8684f79f67bbe5449f7e6cb02cdf669ea83cbe493ecc872184562",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/reduction-and-sext-zext-i1.ll"
+      },
+      {
+        "path": "reduction-mul-sext-zext-i1.ll",
+        "sha256": "28a15ad06407f4d73fd300e7eabf19ab935e55eeacdf3e62254a5740dd91dd76",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/reduction-mul-sext-zext-i1.ll"
+      },
+      {
+        "path": "reduction-or-sext-zext-i1.ll",
+        "sha256": "d0cfdc65d97de9e247c4db8e7a69a2421adc35910c7529795fd1f867724c7a47",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/reduction-or-sext-zext-i1.ll"
+      },
+      {
+        "path": "reduction-shufflevector.ll",
+        "sha256": "6fb7087a0ffcfcaf0abbc0fab655b59c3f6ff45639f3c3629488f34a87c58ea0",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/reduction-shufflevector.ll"
+      },
+      {
+        "path": "reduction-xor-sext-zext-i1.ll",
+        "sha256": "86f5ac6ceed8c4757105bb7461f8f8d7d43e5b4dc02852c1036fb7a31109f8e8",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/reduction-xor-sext-zext-i1.ll"
+      },
+      {
+        "path": "redundant-left-shift-input-masking-after-truncation-variant-c.ll",
+        "sha256": "39a473842d28ffaeeff7203734edc928ec5bbecef0e59b73f5114b43dfcef726",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/redundant-left-shift-input-masking-after-truncation-variant-c.ll"
+      },
+      {
+        "path": "redundant-left-shift-input-masking-after-truncation-variant-d.ll",
+        "sha256": "cb5b811d164d9bdcfd00dbd4fd570a8fb3cc1a19d516e9b42bb3a82bf3eede0a",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/redundant-left-shift-input-masking-after-truncation-variant-d.ll"
+      },
+      {
+        "path": "redundant-left-shift-input-masking-after-truncation-variant-f.ll",
+        "sha256": "4e55cfe623ea6e42d587361fb0dbbadfda0f1f15e24796c1424b636f90bb61e0",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/redundant-left-shift-input-masking-after-truncation-variant-f.ll"
+      },
+      {
+        "path": "redundant-left-shift-input-masking-pr49778.ll",
+        "sha256": "99c30db4eed243296a56118bca59c17ada9d750d34cc9e059a9a8d1d95f14cdc",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/redundant-left-shift-input-masking-pr49778.ll"
+      },
+      {
+        "path": "redundant-left-shift-input-masking-variant-b.ll",
+        "sha256": "bf40ca2306d5911ea13a1f2e59c01e11fd6c0abc2a24e95717e18c4ca8ff4c70",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/redundant-left-shift-input-masking-variant-b.ll"
+      },
+      {
+        "path": "redundant-left-shift-input-masking-variant-d.ll",
+        "sha256": "48fb04087527eaafe6bc230d93c62c98d28ea20386054e2a58ebe861c848a560",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/redundant-left-shift-input-masking-variant-d.ll"
+      },
+      {
+        "path": "redundant-left-shift-input-masking-variant-f.ll",
+        "sha256": "f93d251b3a2247a2641e1bdc227995a636290cedfdb9ce72731fd18803286cda",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/redundant-left-shift-input-masking-variant-f.ll"
+      },
+      {
+        "path": "redundant-right-shift-input-masking.ll",
+        "sha256": "e331024ebd0aa7ca8351ce8748e4d35aa30bc7f7f7b474a019e714dd47fd8d7e",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/redundant-right-shift-input-masking.ll"
+      },
+      {
+        "path": "remove-loop-phi-multiply-by-zero.ll",
+        "sha256": "6cfd6e73726015ecd72c09ce5bcc1af3d783606b652e4235f716652d8d0cc422",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/remove-loop-phi-multiply-by-zero.ll"
+      },
+      {
+        "path": "result-of-add-of-negative-or-zero-is-non-zero-and-no-underflow.ll",
+        "sha256": "6d695b05649e7b5f8d874f8f1c1da7a0cec5b8d9de2ecfb55a1b3d78f04623a1",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/result-of-add-of-negative-or-zero-is-non-zero-and-no-underflow.ll"
+      },
+      {
+        "path": "result-of-usub-is-non-zero-and-no-overflow.ll",
+        "sha256": "e4c235b208b7cd90d0ac9d57563f59c1f3ac8458de6f01515c0b090f20f73622",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/result-of-usub-is-non-zero-and-no-overflow.ll"
+      },
+      {
+        "path": "sadd_sat.ll",
+        "sha256": "43c8bbf28e1c8448f2efb07e4b63fb3b579f73450371e609fd6d3ff0d4578170",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/sadd_sat.ll"
+      },
+      {
+        "path": "scalable-vector-array.ll",
+        "sha256": "db41322159ae002f9de529fa56cf9ad0eafe391e31733802cc510fada6aa75a2",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/scalable-vector-array.ll"
+      },
+      {
+        "path": "scalar_vector_gep.ll",
+        "sha256": "734972b476dcefc4fbf5e1d79c8a672fa9caed9a0c1a33ea81d4602eb6779656",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/scalar_vector_gep.ll"
+      },
+      {
+        "path": "sdiv-knownbits.ll",
+        "sha256": "10992543503501e68f0ba0ffaa72ad382d4f7ec84306b49a85aac71ec28320da",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/sdiv-knownbits.ll"
+      },
+      {
+        "path": "select-abs-positive-mul.ll",
+        "sha256": "2166fd3e8682e4a0d955eccd079bcf9f7bf53375afbc6361edb46a64222bb000",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/select-abs-positive-mul.ll"
+      },
+      {
+        "path": "select-and-cmp.ll",
+        "sha256": "c8070eded4b13a70bf9e78fc8b71db4f981812973c972f4debaafbf22b503839",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/select-and-cmp.ll"
+      },
+      {
+        "path": "select-binop-foldable-floating-point.ll",
+        "sha256": "3241795b4a56d6e3226ce148acc8cc14822c7947e707c63d138eff85e473028e",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/select-binop-foldable-floating-point.ll"
+      },
+      {
+        "path": "select-bitext-bitwise-ops.ll",
+        "sha256": "02b7bd24692ce09b3be9724a4bc0e85469350651ad5e9d525b1d0c5cfd97bd6c",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/select-bitext-bitwise-ops.ll"
+      },
+      {
+        "path": "select-bitext.ll",
+        "sha256": "77643a0626c9aaf271f8d21a64c9909fe7555832d9522705806fee8c70acd695",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/select-bitext.ll"
+      },
+      {
+        "path": "select-icmp-and.ll",
+        "sha256": "10316a741f86f351fb4d7ace5bd49d86c27ef1cdb5d162d9505fd19f3fa46e6f",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/select-icmp-and.ll"
+      },
+      {
+        "path": "select-masked_load.ll",
+        "sha256": "f727e397b7fe09f55c47debb244c0e1d998a75f25cf527ccabd0d9ded46ae2b7",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/select-masked_load.ll"
+      },
+      {
+        "path": "select-of-bittest.ll",
+        "sha256": "2cd05f5e0409f2cbf2ae8fa7425de3a42e97e62abe913177c8911189dbc559f3",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/select-of-bittest.ll"
+      },
+      {
+        "path": "select-safe-bool-transforms.ll",
+        "sha256": "5d03f57d9bb59d4dd43aad436c0860fb2d88e0a017236483671db07c3c6aa1ec",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/select-safe-bool-transforms.ll"
+      },
+      {
+        "path": "select-safe-impliedcond-transforms.ll",
+        "sha256": "93ca8f22da3148acbc81698dad1d6a8b0ff5da8a135f502c44c454871c8bbe42",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/select-safe-impliedcond-transforms.ll"
+      },
+      {
+        "path": "set-lowbits-mask-canonicalize.ll",
+        "sha256": "7d08b6f37ecc564e785ee9a08afa9be76d4467b56e52e8bcd6afe27e1647f173",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/set-lowbits-mask-canonicalize.ll"
+      },
+      {
+        "path": "sext-and.ll",
+        "sha256": "8c9a3b88af095c84b82357f625bebc90224f85a1df712502fca55ee005233689",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/sext-and.ll"
+      },
+      {
+        "path": "shift-amount-reassociation-with-truncation-shl.ll",
+        "sha256": "8d7df895c8e14621a896f2e9c020b014789690ae7680baf2bf9b05c1a5a05799",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/shift-amount-reassociation-with-truncation-shl.ll"
+      },
+      {
+        "path": "shift-by-signext.ll",
+        "sha256": "17221e631658c07191fb8a5d5f2f60e8a93e339066cc1d26132d5d278f52cac9",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/shift-by-signext.ll"
+      },
+      {
+        "path": "shift-direction-in-bit-test.ll",
+        "sha256": "85fbe196feda7dd664f9ad57547c39fe7b2586361a910cf21e1e3ad0e5687aae",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/shift-direction-in-bit-test.ll"
+      },
+      {
+        "path": "shift-shift.ll",
+        "sha256": "3e2ea2ee0df84eb07c77d5b735c64a272bead113bfc698a8e1f1f51e3c8a7f81",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/shift-shift.ll"
+      },
+      {
+        "path": "shift.ll",
+        "sha256": "a1fe43aa800784f7f19309795079d287181cfd170e0fd5d0be376fff0c2fc83d",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/shift.ll"
+      },
+      {
+        "path": "shl-and-signbit-icmpeq-zero.ll",
+        "sha256": "d3de5fee14cf17c16c59a1debdfc452df616a79e421d9513dcf01f00082bccae",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/shl-and-signbit-icmpeq-zero.ll"
+      },
+      {
+        "path": "shl-factor.ll",
+        "sha256": "f68e21e9fa8215fa0c6a8fb4a9ee7076bcafae243b702f34bb377fab0fdc943c",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/shl-factor.ll"
+      },
+      {
+        "path": "shufflevector-div-rem-inseltpoison.ll",
+        "sha256": "b300f0521cef1c31de441cacdb7491e154f6fd2e4bf214593332d8cc1be8987c",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/shufflevector-div-rem-inseltpoison.ll"
+      },
+      {
+        "path": "shufflevector_freezepoison.ll",
+        "sha256": "15ff39f0e19f53561ca815d0871c39b3663e2cc962b5ca38225d9d468c0c926b",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/shufflevector_freezepoison.ll"
+      },
+      {
+        "path": "sign-test-and-or.ll",
+        "sha256": "f8f3a6b5a26d5de9775e73c2b647e66a3c26f7adbf02d2dbaab766e009e7a06e",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/sign-test-and-or.ll"
+      },
+      {
+        "path": "signed-mul-lack-of-overflow-check-via-mul-sdiv.ll",
+        "sha256": "5bc04dbb82c4bab849c3a3a04f96a9a487b24f4eace23f7a8a471d97dd243b29",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/signed-mul-lack-of-overflow-check-via-mul-sdiv.ll"
+      },
+      {
+        "path": "simplify-demanded-bits-pointer.ll",
+        "sha256": "7c5a3348588e19802b241a713a60005dcf82278b163ea7d8e6eebcbad893c0d7",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/simplify-demanded-bits-pointer.ll"
+      },
+      {
+        "path": "simplify-demanded-fpclass-canonicalize.ll",
+        "sha256": "06bba128bb065302dd4184b8a91df6a007ec22f09dd7b4bb6f49d754c32f3985",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/simplify-demanded-fpclass-canonicalize.ll"
+      },
+      {
+        "path": "simplify-demanded-fpclass-copysign.ll",
+        "sha256": "32b3310ec76739ca7a685d135ba2e6c9ce99bca2db040130b5646b1f83d12a02",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/simplify-demanded-fpclass-copysign.ll"
+      },
+      {
+        "path": "simplify-demanded-fpclass-fadd.ll",
+        "sha256": "c3717231958600217b76b13bba9840a37884a166a8757e039478171c5c8fdf4c",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/simplify-demanded-fpclass-fadd.ll"
+      },
+      {
+        "path": "simplify-demanded-fpclass-fdiv.ll",
+        "sha256": "f8a1a1849ef1bb1869bdf818f0dd9cff2b79781cb64ffc79117a1e94d76f124d",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/simplify-demanded-fpclass-fdiv.ll"
+      },
+      {
+        "path": "simplify-demanded-fpclass-fptrunc-denormal.ll",
+        "sha256": "de1da95d50ed8a908478e97135a6d00ce4fb5dd3aeee44c94a49d3d76d97ee87",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/simplify-demanded-fpclass-fptrunc-denormal.ll"
+      },
+      {
+        "path": "simplify-demanded-fpclass-fptrunc-round.ll",
+        "sha256": "e9c1417a483217c74a9d00fe6f208c38cccd942525c61c4bd04c8f413dea917a",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/simplify-demanded-fpclass-fptrunc-round.ll"
+      },
+      {
+        "path": "simplify-demanded-fpclass-frexp.ll",
+        "sha256": "be56b527ed8509ad196885582756524e8de54df1550d0819ce470d10a72f9929",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/simplify-demanded-fpclass-frexp.ll"
+      },
+      {
+        "path": "simplify-demanded-fpclass-fsub.ll",
+        "sha256": "7951e56fc67d0fa0ccaf6a8e7451a20a83fa3bef1c9c504afb45143e57253ac4",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/simplify-demanded-fpclass-fsub.ll"
+      },
+      {
+        "path": "simplify-demanded-fpclass-insertelement.ll",
+        "sha256": "2384fab5b7b4b08cd7f268d73ba86405fda6413ef67b93ffde6f8a8a8c4811e1",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/simplify-demanded-fpclass-insertelement.ll"
+      },
+      {
+        "path": "simplify-demanded-fpclass-ldexp.ll",
+        "sha256": "c4128de1b348132b6203e06cec1d6127f8439853309d04cd39bc54fdea24face",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/simplify-demanded-fpclass-ldexp.ll"
+      },
+      {
+        "path": "simplify-demanded-fpclass-powi.ll",
+        "sha256": "2aa544922d6181b9c54024df4cbb9f395a2beabea6c92047980e5cc994d6f90d",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/simplify-demanded-fpclass-powi.ll"
+      },
+      {
+        "path": "simplify-demanded-fpclass-vector-reduce-fmin-fmax.ll",
+        "sha256": "48726a2a6ae087bcc6cfe0c087ce152988d91a83556cf23c5d07b4c309844069",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/simplify-demanded-fpclass-vector-reduce-fmin-fmax.ll"
+      },
+      {
+        "path": "simplify-demanded-fpclass.ll",
+        "sha256": "7e7c34fd81d53e98f75811e1c9740e4a94813b85aae12d0a47f73884f0fdc93d",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/simplify-demanded-fpclass.ll"
+      },
+      {
+        "path": "sink-not-into-and.ll",
+        "sha256": "da695d422cba3f44384c168e02b85fbc16ab84252d964aa23603fc8e7033580d",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/sink-not-into-and.ll"
+      },
+      {
+        "path": "sink-not-into-logical-and.ll",
+        "sha256": "62dd09e3481643465d441e1f2a9ce7bcb415dda29ec0569d65ecad01e3e773d8",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/sink-not-into-logical-and.ll"
+      },
+      {
+        "path": "sink-not-into-logical-or.ll",
+        "sha256": "93f56c0881495ae3e99631caaef3e0453fa9de76befb71dfc3539946c9fcce51",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/sink-not-into-logical-or.ll"
+      },
+      {
+        "path": "sink-not-into-or.ll",
+        "sha256": "81f9960bc36ef020aaf2003e9abfbb4b5b09d9421515889a952b7fe9ad761b84",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/sink-not-into-or.ll"
+      },
+      {
+        "path": "smulo.ll",
+        "sha256": "4b4889eb6d8112c7c01e1140a6b10f01a37277bcec1d455a798f7a4c9f575e55",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/smulo.ll"
+      },
+      {
+        "path": "srem-via-sdiv-mul-sub.ll",
+        "sha256": "292e79196865019973fdef584cd9fdf2eac02bf7aca1c0edf73ed73d47c9e9fe",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/srem-via-sdiv-mul-sub.ll"
+      },
+      {
+        "path": "ssubo.ll",
+        "sha256": "e5bd647f89c1c8bc8a6b1862a19ef33145b59e9b3602596360b6a73e04d5d6df",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/ssubo.ll"
+      },
+      {
+        "path": "storemerge-pcsections.ll",
+        "sha256": "0c1fdfd39a343db7cb347c2b2bfe37c072d48833f682b01226846d1ce1094881",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/storemerge-pcsections.ll"
+      },
+      {
+        "path": "strict-sub-underflow-check-to-comparison-of-sub-operands.ll",
+        "sha256": "dffd6e13aa057dd809f616bcaf16f8b6facf5cd7089299a8e0bfd692d36a3b73",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/strict-sub-underflow-check-to-comparison-of-sub-operands.ll"
+      },
+      {
+        "path": "sub-and-or-neg-xor.ll",
+        "sha256": "2e10bc5955869c06bb051df46f9695cd3cbf9b2b5baba7c0de19eeddc490ef03",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/sub-and-or-neg-xor.ll"
+      },
+      {
+        "path": "sub-from-sub.ll",
+        "sha256": "8acb83fddbe09041674935844347e7f52875ab317de4ee0b5ec234e8a6fcce5a",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/sub-from-sub.ll"
+      },
+      {
+        "path": "sub-lshr-or-to-icmp-select.ll",
+        "sha256": "efba65d6baf1b6f1a17f8a582e5140f08f6c5672c3783c9ee99c777a29bcff1f",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/sub-lshr-or-to-icmp-select.ll"
+      },
+      {
+        "path": "sub-nuw-mask-zext.ll",
+        "sha256": "9c91a8ad008cf08c45d83fa49bf5c99baf8fbb85f186c9fe2a06003bd1163056",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/sub-nuw-mask-zext.ll"
+      },
+      {
+        "path": "sub-of-negatible-inseltpoison.ll",
+        "sha256": "674937f420e9696405828a79e7e55887feeab7fd211d598c0f0e0f2331a4e76c",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/sub-of-negatible-inseltpoison.ll"
+      },
+      {
+        "path": "sub-or-and-xor.ll",
+        "sha256": "7f80d8aa4d45889958db51c04c1db3a6fcc7cb93d88db66b43067ca488bf3d4b",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/sub-or-and-xor.ll"
+      },
+      {
+        "path": "sub-sext-add.ll",
+        "sha256": "0ca61390f17450c909c8b6b72b37cfa723c7304ff4f8ef5999f00db68e77cd2d",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/sub-sext-add.ll"
+      },
+      {
+        "path": "sub-xor-or-neg-and.ll",
+        "sha256": "d774ea172b853365c35e39a774454353104312cf1ec99f3966a7744f9b497e4e",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/sub-xor-or-neg-and.ll"
+      },
+      {
+        "path": "sub.ll",
+        "sha256": "b0cbf96f6642cc99cd19148b27125301e9faafae99f88974ba4077193ef676a4",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/sub.ll"
+      },
+      {
+        "path": "subtract-of-one-hand-of-select.ll",
+        "sha256": "b83c7d496af204516ce13772b3592225e3bfcac9ba85ffbe7c0400f308635a85",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/subtract-of-one-hand-of-select.ll"
+      },
+      {
+        "path": "trunc-demand.ll",
+        "sha256": "6dfa845adf2a798d8174964908c6af3a3deb7e23845d97c92e0de86cddd333bc",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/trunc-demand.ll"
+      },
+      {
+        "path": "uadd-with-overflow.ll",
+        "sha256": "2a850c8a7d6d91d73ee3673f21f4a56140d2c5b6e34c292f010ef3311cb124cb",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/uadd-with-overflow.ll"
+      },
+      {
+        "path": "uaddo.ll",
+        "sha256": "0846dfd8d322fec1b22ef1068f5f859a758f06c0d6097cbb8ea43d1943ea791a",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/uaddo.ll"
+      },
+      {
+        "path": "uaddo2.ll",
+        "sha256": "40b19cb3c92f2fc500b4222fdc9260b51625764d2bfb1633ba532de1eab95483",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/uaddo2.ll"
+      },
+      {
+        "path": "unfold-masked-merge-with-const-mask-scalar.ll",
+        "sha256": "cfb7197e8f37a990b3cf882b8acdf36f59f0bd815529a3cb435ed4988bc3aef1",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/unfold-masked-merge-with-const-mask-scalar.ll"
+      },
+      {
+        "path": "unsigned-add-overflow-check-via-add.ll",
+        "sha256": "67892f9512a63f3bd807b85212451fd16913fb9c7890edf2226b01b6d3194649",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/unsigned-add-overflow-check-via-add.ll"
+      },
+      {
+        "path": "unsigned-add-overflow-check-via-xor.ll",
+        "sha256": "2c1d30548497051c30e7e756d19ac58c8d49696b0911142308fcca506c936813",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/unsigned-add-overflow-check-via-xor.ll"
+      },
+      {
+        "path": "unsigned-mul-lack-of-overflow-check-via-mul-udiv.ll",
+        "sha256": "bba6f648e98f0bdc6a36d4516fce4f24b2af04563ab42365d68fafe3436930ca",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/unsigned-mul-lack-of-overflow-check-via-mul-udiv.ll"
+      },
+      {
+        "path": "unsigned-sub-overflow-check.ll",
+        "sha256": "b0cc19e2316ff089935a50e2d72635e33a557830bdaac77bb702474d1292381a",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/unsigned-sub-overflow-check.ll"
+      },
+      {
+        "path": "variable-signext-of-variable-high-bit-extraction.ll",
+        "sha256": "7c9622cb152ac277b4f757c4cbe2fcd232611115d9edb00052f79d45718aa1a2",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/variable-signext-of-variable-high-bit-extraction.ll"
+      },
+      {
+        "path": "vec_demanded_elts-inseltpoison.ll",
+        "sha256": "47fb84eda3e114c3aee925af5765e8d2daff36bd42a517e0f420c737a66ad64a",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/vec_demanded_elts-inseltpoison.ll"
+      },
+      {
+        "path": "vec_udiv_to_shift.ll",
+        "sha256": "b47bbd187d0a08dec497a817bb5c4285b93a13969ed3825c0937c5d76ffa77d1",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/vec_udiv_to_shift.ll"
+      },
+      {
+        "path": "vector-casts-inseltpoison.ll",
+        "sha256": "fb815505319c9b898c6c1775c2407a928e82fd3011cd8e7e1aeee878f30ad64a",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/vector-casts-inseltpoison.ll"
+      },
+      {
+        "path": "vector-casts.ll",
+        "sha256": "79fe297ccf87cb8f21b6bac344d6aa8604675d639483c177d43524bcb6836736",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/vector-casts.ll"
+      },
+      {
+        "path": "vector-mul.ll",
+        "sha256": "c9db02be3f019f3a05250f67517d210c93ca0d681175c443faae573fe9eb534d",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/vector-mul.ll"
+      },
+      {
+        "path": "vector-reduce-add-known-bits.ll",
+        "sha256": "b319ef57d50932a6b07831e2abd3f44722ea58a683bda2fa83d3a2c0d8a775a0",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/vector-reduce-add-known-bits.ll"
+      },
+      {
+        "path": "vector-reduce-min-max-known.ll",
+        "sha256": "2f672cd4b18e96a42eb2c9aab9b540b0f5c5e7681c6322996318bf7ccb96ac95",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/vector-reduce-min-max-known.ll"
+      },
+      {
+        "path": "vector-reductions.ll",
+        "sha256": "9f777455942f6e36dd252875d9d1c9f45865e2f653cd3b544ae38d777b9e81ee",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/vector-reductions.ll"
+      },
+      {
+        "path": "vector-type.ll",
+        "sha256": "60e151faf317540865f595748e4f15c82bf23389eabc49397668481997a4002b",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/vector-type.ll"
+      },
+      {
+        "path": "vector_gep1-inseltpoison.ll",
+        "sha256": "80ed20f58261b9af85e64dacb637ef50c13c205ce2f39e852f78992a6abda741",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/vector_gep1-inseltpoison.ll"
+      },
+      {
+        "path": "xor-ashr.ll",
+        "sha256": "2cc218e361ff2e2eab9da13f38646ac7ec00db551ffef1f134de7ec47865b84e",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/xor-ashr.ll"
+      },
+      {
+        "path": "xor-of-icmps-with-extra-uses.ll",
+        "sha256": "7333f1534a81e55d0d17061ee58b96440d9327aaf09f78f76bca8f815e7f1b7e",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/xor-of-icmps-with-extra-uses.ll"
+      },
+      {
+        "path": "xor.ll",
+        "sha256": "508049bf30b4aafde4cbb86554da02e09063defc72e8268b4e7f28a4103f6562",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/xor.ll"
+      },
+      {
+        "path": "zero-point-zero-add.ll",
+        "sha256": "4abde159d0bcafa7d0836b59627f1a557383dc4150543a6dd484eea1b9d45b35",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/zero-point-zero-add.ll"
+      },
+      {
+        "path": "zext-bool-add-sub.ll",
+        "sha256": "20bb90fcad97308fed95cf7cda5eea7b2dbf9df466535eabfe7bdc3b1c3bc39b",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/zext-bool-add-sub.ll"
+      },
+      {
+        "path": "zext-fold.ll",
+        "sha256": "125c3662730bb317d2b84747097252829b68c444537d97a1167aecfdf61e8183",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/zext-fold.ll"
+      },
+      {
+        "path": "zext-or-icmp.ll",
+        "sha256": "a82dab675f9b71f20b390ef2a61d460a88d9115863c48da87b35845cc4f416eb",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/zext-or-icmp.ll"
+      },
+      {
+        "path": "zext-sub-trunc.ll",
+        "sha256": "7be7b33e98839b81140830e63948587f324d1e33c38a4707c154252043119157",
+        "url": "https://raw.githubusercontent.com/llvm/llvm-project/da1c2cb83f215302ac732a57a7590703ae3a7db9/llvm/test/Transforms/InstCombine/zext-sub-trunc.ll"
+      }
+    ],
+    "license": "Apache-2.0 WITH LLVM-exception",
+    "repo": "llvm/llvm-project"
+  }
+}

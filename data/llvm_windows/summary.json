@@ -1,0 +1,7 @@
+{
+  "exported_proposals": 170,
+  "limit": 2500,
+  "note": "Windows abstract external SSA values as independent inputs.",
+  "structural_proposals": 170,
+  "unique_windows_seen": 856
+}

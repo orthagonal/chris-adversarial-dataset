@@ -1,0 +1,8 @@
+{"beats_both_originals": ["llvm"], "id": "91e15bb144e43cf03004ce09", "native_checks": 2000, "sizes": {"gcc": {"original": 8, "rewritten": 8}, "llvm": {"original": 9, "rewritten": 7}}}
+{"beats_both_originals": ["llvm"], "id": "9e18001d5615b5d338fd41d8", "native_checks": 2000, "sizes": {"gcc": {"original": 8, "rewritten": 8}, "llvm": {"original": 10, "rewritten": 7}}}
+{"beats_both_originals": ["gcc"], "id": "ad3fcabddd5a865f060d978b", "native_checks": 2000, "sizes": {"gcc": {"original": 17, "rewritten": 14}, "llvm": {"original": 16, "rewritten": 16}}}
+{"beats_both_originals": ["gcc"], "id": "b81e0275280540a69e3c5c4c", "native_checks": 2000, "sizes": {"gcc": {"original": 17, "rewritten": 14}, "llvm": {"original": 16, "rewritten": 16}}}
+{"beats_both_originals": ["gcc"], "id": "4424b44ca97a31e6f51cbadd", "native_checks": 2000, "sizes": {"gcc": {"original": 17, "rewritten": 13}, "llvm": {"original": 16, "rewritten": 16}}}
+{"beats_both_originals": ["gcc"], "id": "9546092237e97d830b7747c7", "native_checks": 2000, "sizes": {"gcc": {"original": 17, "rewritten": 13}, "llvm": {"original": 16, "rewritten": 16}}}
+{"beats_both_originals": ["gcc"], "id": "63feeab9edcc402f6fe0af1e", "native_checks": 2000, "sizes": {"gcc": {"original": 17, "rewritten": 13}, "llvm": {"original": 16, "rewritten": 16}}}
+{"beats_both_originals": ["gcc"], "id": "2c4ac16c596a1c20cbd576cb", "native_checks": 2000, "sizes": {"gcc": {"original": 17, "rewritten": 13}, "llvm": {"original": 16, "rewritten": 16}}}

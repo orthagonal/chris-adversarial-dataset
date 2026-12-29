@@ -1,0 +1,9 @@
+{
+  "downloaded": {
+    "gcc": 300,
+    "llvm": 300
+  },
+  "note": "Unsupported tests are retained as licensed source references, not executable rewrites.",
+  "proposals": 729,
+  "seeds": 238
+}

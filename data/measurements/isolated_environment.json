@@ -1,0 +1,19 @@
+{
+  "versions": {
+    "gcc": "gcc (Debian 14.2.0-19) 14.2.0",
+    "llvm": "clang version 18.1.6 (https://github.com/ziglang/zig-bootstrap 98bc6bf4fc4009888d33941daf6b600d20a42a56)"
+  },
+  "target": "Linux ELF x86-64 Haswell",
+  "flags": [
+    "-std=c17",
+    "-O2",
+    "-march=haswell",
+    "-g0",
+    "-fPIC"
+  ],
+  "gcc_extra": [
+    "-fno-ipa-icf"
+  ],
+  "random_seed": 291,
+  "random_inputs_per_backend": 1000
+}

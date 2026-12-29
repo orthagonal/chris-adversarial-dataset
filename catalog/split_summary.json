@@ -1,0 +1,11 @@
+{
+  "counts": {
+    "test": 798,
+    "train": 5111,
+    "validation": 2944
+  },
+  "groups": 137,
+  "largest_group": 2517,
+  "note": "Suggested conservative grouping by shared expressions, source family, URL and parent. Inspect source overlap before training.",
+  "records": 8853
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Adversarial scalar rewrite record",
+  "type": "object",
+  "required": ["id", "left", "right", "width", "phase", "scope", "proof", "origin", "ir_file", "before_symbol", "after_symbol", "pdl_file", "pdl_symbol"],
+  "properties": {
+    "id": {"type": "string"},
+    "left": {"$ref": "#/$defs/expression"},
+    "right": {"$ref": "#/$defs/expression"},
+    "width": {"enum": [8, 16, 32, 64]},
+    "phase": {"type": "string"},
+    "scope": {"type": "string"},
+    "proof": {"enum": ["proved", "counterexample", "unknown"]},
+    "origin": {"type": "string"},
+    "ir_file": {"type": "string"},
+    "before_symbol": {"type": "string"},
+    "after_symbol": {"type": "string"},
+    "pdl_file": {"type": ["string", "null"]},
+    "pdl_symbol": {"type": ["string", "null"]}
+  },
+  "$defs": {
+    "expression": {
+      "oneOf": [
+        {"type": "integer", "minimum": 0},
+        {"type": "string", "pattern": "^arg[0-9]+$"},
+        {
+          "type": "array",
+          "prefixItems": [
+            {"enum": ["addi", "subi", "muli", "andi", "ori", "xori", "shli", "shrui"]},
+            {"$ref": "#/$defs/expression"},
+            {"$ref": "#/$defs/expression"}
+          ],
+          "minItems": 3,
+          "maxItems": 3
+        }
+      ]
+    }
+  }
+}

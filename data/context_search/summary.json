@@ -1,0 +1,15 @@
+{
+  "note": "Generated contexts, not original library functions. Recheck isolated builds and runtime before claiming performance.",
+  "proved_wins": 32,
+  "searched": 8000,
+  "seed": 7291,
+  "strict_wins": 32,
+  "versions": {
+    "gcc": "gcc (Debian 14.2.0-19) 14.2.0",
+    "llvm": "clang version 18.1.6 (https://github.com/ziglang/zig-bootstrap 98bc6bf4fc4009888d33941daf6b600d20a42a56)"
+  },
+  "wins_by_backend": {
+    "gcc": 29,
+    "llvm": 8
+  }
+}

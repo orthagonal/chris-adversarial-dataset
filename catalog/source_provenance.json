@@ -1,0 +1,31 @@
+{
+  "historical_archives": [
+    {
+      "name": "NeuroCompiler_aligned_rewrite_scoring.zip",
+      "sha256": "5a3bb4d508841aedaea9dd4b1c3173acca504c6ab9cd0c7ffb5ed4deb02f2d1e"
+    },
+    {
+      "name": "NeuroCompiler_adversarial_rewrite_search.zip",
+      "sha256": "4dea784a1601284e9d491871b2bc2c2feeadae04ee53dba026883c244d1bf1d2"
+    },
+    {
+      "name": "NeuroCompiler_library_rewrite_replay.zip",
+      "sha256": "346b220427ef5cf7bb80bf25946d4361605c431129e21f3b7eeddb0d9caea0de"
+    }
+  ],
+  "library_snapshot": [
+    {
+      "path": "data/library_case/source/lz4.c",
+      "sha256": "9396f7de527bc8435de9c7569fb7998e56545a84b4f3c2d808c0235c01774539"
+    },
+    {
+      "path": "data/library_case/source/lz4.h",
+      "sha256": "26b82efc53d1570f3b54eef02e9c4764c1ad374ff03cac04e2ced5ea4d4c552f"
+    },
+    {
+      "path": "data/library_case/source/lz4hc.h",
+      "sha256": "e43824e8a9ba16f54100c4ccbccfa5782a858ca9ab83c48aac303fea3e76e21e"
+    }
+  ],
+  "note": "Historical archives are not bundled. Their normalized expressions and measurements are included in the repository."
+}

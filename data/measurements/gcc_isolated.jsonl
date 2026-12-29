@@ -1,0 +1,12 @@
+{"beats_both_originals": ["llvm"], "id": "e221b7aeb292f697e700f830", "native_checks": 2000, "sizes": {"gcc": {"original": 70, "rewritten": 70}, "llvm": {"original": 58, "rewritten": 57}}}
+{"beats_both_originals": ["llvm"], "id": "2cb6efd8865caeddfbe18eee", "native_checks": 2000, "sizes": {"gcc": {"original": 70, "rewritten": 70}, "llvm": {"original": 58, "rewritten": 57}}}
+{"beats_both_originals": ["llvm"], "id": "ecca1b6e4dd478402005d09b", "native_checks": 2000, "sizes": {"gcc": {"original": 70, "rewritten": 70}, "llvm": {"original": 58, "rewritten": 57}}}
+{"beats_both_originals": ["llvm"], "id": "9666bb5834e5ce7ef08ac6a8", "native_checks": 2000, "sizes": {"gcc": {"original": 70, "rewritten": 70}, "llvm": {"original": 58, "rewritten": 57}}}
+{"beats_both_originals": ["llvm"], "id": "5f3d01be8939c571c9b9854c", "native_checks": 2000, "sizes": {"gcc": {"original": 71, "rewritten": 71}, "llvm": {"original": 61, "rewritten": 59}}}
+{"beats_both_originals": ["llvm"], "id": "ed0741cdc51b52b1781fc7eb", "native_checks": 2000, "sizes": {"gcc": {"original": 71, "rewritten": 70}, "llvm": {"original": 61, "rewritten": 59}}}
+{"beats_both_originals": ["llvm"], "id": "22f61f48f4d3b461c874c635", "native_checks": 2000, "sizes": {"gcc": {"original": 71, "rewritten": 72}, "llvm": {"original": 61, "rewritten": 59}}}
+{"beats_both_originals": ["llvm"], "id": "7628ec9003fcc5d5c9f24335", "native_checks": 2000, "sizes": {"gcc": {"original": 71, "rewritten": 71}, "llvm": {"original": 58, "rewritten": 57}}}
+{"beats_both_originals": ["llvm"], "id": "ae7dc131821787f80aab96d4", "native_checks": 2000, "sizes": {"gcc": {"original": 71, "rewritten": 71}, "llvm": {"original": 58, "rewritten": 57}}}
+{"beats_both_originals": ["llvm"], "id": "6d3b968cb2ffb8690ca49a03", "native_checks": 2000, "sizes": {"gcc": {"original": 34, "rewritten": 34}, "llvm": {"original": 34, "rewritten": 32}}}
+{"beats_both_originals": ["llvm"], "id": "6f41c171b63a2720950f8d9a", "native_checks": 2000, "sizes": {"gcc": {"original": 34, "rewritten": 34}, "llvm": {"original": 34, "rewritten": 32}}}
+{"beats_both_originals": ["llvm"], "id": "2fe2825033d5fca51ca9b4ac", "native_checks": 2000, "sizes": {"gcc": {"original": 55, "rewritten": 58}, "llvm": {"original": 62, "rewritten": 50}}}

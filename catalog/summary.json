@@ -1,0 +1,37 @@
+{
+  "exported_records": 8879,
+  "isolated_rechecked": 1077,
+  "isolated_winning_records": 994,
+  "issue_leads": 2040,
+  "issue_leads_by_phase_hint": {
+    "code_emission": 5,
+    "frontend": 3,
+    "instruction_selection": 48,
+    "link_time": 11,
+    "machine_optimization": 4,
+    "register_allocation": 22,
+    "ssa": 753,
+    "unclassified": 1201
+  },
+  "note": "Unique wins are exact directed expression pairs, not distinct optimization families. Phase hints on issue leads are heuristic.",
+  "proof_counts": {
+    "counterexample": 4,
+    "proved": 8853,
+    "unknown": 22
+  },
+  "rewrite_kinds": {
+    "commutative_reordering": 810,
+    "structural_change": 184
+  },
+  "unique_isolated_size_wins": 994,
+  "winning_origins": {
+    "gcc_issue_generated_search": 1,
+    "gcc_test_generated_search": 10,
+    "generated_upstream_context": 906,
+    "historical_aligned_search": 54,
+    "historical_context_search": 8,
+    "historical_library_isolation": 1,
+    "llvm_test_generated_search": 10,
+    "llvm_window_generated_search": 4
+  }
+}

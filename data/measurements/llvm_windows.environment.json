@@ -1,0 +1,18 @@
+{
+  "versions": {
+    "gcc": "gcc (Debian 14.2.0-19) 14.2.0",
+    "llvm": "clang version 18.1.6 (https://github.com/ziglang/zig-bootstrap 98bc6bf4fc4009888d33941daf6b600d20a42a56)"
+  },
+  "flags": [
+    "-std=c17",
+    "-O2",
+    "-march=haswell",
+    "-g0"
+  ],
+  "gcc_extra": [
+    "-fno-ipa-icf"
+  ],
+  "target": "ELF x86-64 Haswell",
+  "records": 159,
+  "note": "Symbol size only; functions compiled in one translation unit. Recheck wins in isolation."
+}

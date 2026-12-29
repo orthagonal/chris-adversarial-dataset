@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+*.o
+*.so
+*.dll
+*.exe

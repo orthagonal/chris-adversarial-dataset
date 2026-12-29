@@ -1,0 +1,18 @@
+{
+  "beats_both_by_backend": {
+    "gcc": 110,
+    "llvm": 14
+  },
+  "distinct_pairs_with_win": 118,
+  "note": "Historical size measurements; candidates include ties and losses. Context search can repeat a pair for different backends.",
+  "pdl_count": 5523,
+  "proof_counts": {
+    "proved": 5523,
+    "unknown": 11
+  },
+  "records": 5534,
+  "versions": {
+    "gcc": "gcc (Debian 14.2.0-19) 14.2.0",
+    "llvm": "clang version 18.1.6 (https://github.com/ziglang/zig-bootstrap 98bc6bf4fc4009888d33941daf6b600d20a42a56)"
+  }
+}
