@@ -1,6 +1,6 @@
 # Chris’s Adversarial Data Set
 
-A research corpus of compiler optimization opportunities, represented as typed MLIR expressions and executable PDL rewrite patterns. Each admitted size win records its source, exact expressions, proof result, compiler settings and independently measured machine-code sizes.
+A research corpus of C compiler optimization opportunities, represented as typed MLIR expressions and executable PDL rewrite patterns. Each admitted size win records its source, exact expressions, proof result, compiler settings and independently measured machine-code sizes.
 
 The current corpus covers **pure scalar SSA arithmetic**. It also includes a larger index of potential opportunities in other phases. Those leads have tentative labels and still need extraction and validation.
 
